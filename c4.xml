@@ -24,136 +24,6 @@
 		<display-name>E4 Extra</display-name>
 		<icon src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/E4_Extra_logo_2022.svg/220px-E4_Extra_logo_2022.svg.png" />
 	</channel>
-	<programme channel="C4" start="20261220054500 +0000" stop="20261220061000 +0000">
-		<title>The Simpsons</title>
-		<desc>Team Homer: Homer forms a bowling team - the Pin Pals - with Moe, Apu and Otto. But when Mr Burns muscles in on the team, one of the original members has to go... (S7 Ep12/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220061000 +0000" stop="20261220063500 +0000">
-		<title>Cheers</title>
-		<desc>Pitch It Again, Sam: Sam's old baseball rival goads him into a final exhibition match, but Sam isn't too sure he wants to participate. Woody becomes fond of a stray dog. (S9 Ep22/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220063500 +0000" stop="20261220070500 +0000">
-		<title>Cheers</title>
-		<desc>Rat Girl: Lilith is heartbroken when her favourite lab rat dies. Sam's surprised when a bar customer rejects his advances - and is stunned when he finds out why. (S9 Ep23/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220070500 +0000" stop="20261220073000 +0000">
-		<title>Cheers</title>
-		<desc>Home Malone: Frasier asks Sam to babysit young Frederick, despite Lilith's reservations, but the evening is a disaster. Woody's girlfriend Kelly gets a job at Cheers. (S9 Ep24/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220073000 +0000" stop="20261220075500 +0000">
-		<title>The Simpsons</title>
-		<desc>Marge Be Not Proud: Bart gets on the wrong side of a scary security guard - and Marge - when he steals the latest computer game from the Try-N-Save. (S7 Ep11/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220075500 +0000" stop="20261220082500 +0000">
-		<title>The Simpsons</title>
-		<desc>Lisa the Iconoclast: Lisa discovers that Springfield's founder was a murderous pirate who tried to assassinate George Washington and decides to tell everyone the truth. (S7 Ep16/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220082500 +0000" stop="20261220085500 +0000">
-		<title>The Simpsons</title>
-		<desc>Homer the Smithers: When Smithers goes on holiday, he worries that Mr Burns will replace him permanently. So he finds the worst possible person to fill in for him: Homer. (S7 Ep17/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220085500 +0000" stop="20261220092500 +0000">
-		<title>The Simpsons</title>
-		<desc>Bart the Fink: Bart gets Krusty the Clown busted for tax evasion. Then Krusty disappears in a mysterious plane crash... (S7 Ep15/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220092500 +0000" stop="20261220100000 +0000">
-		<title>The Simpsons</title>
-		<desc>The Day the Violence Died: Bart and Lisa help a homeless man (guest star Kirk Douglas), who claims that he invented Itchy &amp; Scratchy, to sue the programme makers. (S7 Ep18/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220100000 +0000" stop="20261220130000 +0000">
-		<title>Live: Sunday Brunch</title>
-		<desc>Chris McCausland chats about his new comedy tour. Giovanna Fletcher tells us about the theatre show she's starring in. Lisa McGrillis talks about the new TV adaptation of Adrian Mole.</desc>
-		<icon src="https://ic.c4assets.com/vps/sunday-brunch/3A2162EF-ED57-48FD-96C2ED73D12DC232.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220130000 +0000" stop="20261220145000 +0000">
-		<title>Deck the Halls</title>
-		<desc>(2006) Comedy. Neighbours Matthew Broderick and Danny DeVito get extremely competitive as they festoon their houses with increasingly outrageous festive decorations and lights.</desc>
-		<icon src="https://ic.c4assets.com/vps/deck-the-halls/09E4F81A-BAD3-499D-A68CA80CF5AC5D40.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220145000 +0000" stop="20261220165500 +0000">
-		<title>Arthur Christmas</title>
-		<desc>(2011) Aardman CGI animated comedy. When a little girl's Christmas present is forgotten, Santa's son Arthur (voiced by James McAvoy) sets out to deliver it - causing mayhem along the way.</desc>
-		<icon src="https://ic.c4assets.com/vps/arthur-christmas/F7D595A6-34B5-4826-BC79CB1B462FDC0A.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220165500 +0000" stop="20261220172500 +0000">
-		<title>Channel 4 News</title>
-		<desc>Channel 4's flagship news programme. Including the weather.</desc>
-		<icon src="https://ic.c4assets.com/vps/channel-4-news/B81EC798-A92D-4977-900910B1EDB05E82.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220172500 +0000" stop="20261220184500 +0000">
-		<title>Hamleys: Top 100 Toys of All Time</title>
-		<desc>Hamleys opens its doors for a celeb-packed celebration of the toys that defined generations. From timeless classics to modern icons, we explore the biggest toy crazes of the last 200 years.</desc>
-		<icon src="https://ic.c4assets.com/vps/hamleys-top-100-toys-90/23712B1A-7B3D-425C-A4F2E9D19E4CDFF1.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220184500 +0000" stop="20261220200000 +0000">
-		<title>The Great Christmas Bake Off</title>
-		<desc>Ding dong merrily on pie! Deck the ovens and take a peep into the tent, as stars from Peep Show create biscuit decorations, a Boxing Day classic and their favourite moments in cake form.</desc>
-		<icon src="https://ic.c4assets.com/vps/the-great-british-bake-off-christmas-special-series-9-16/C272CD62-CF9C-494E-B808B3D282FE3B4B.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220200000 +0000" stop="20261220210000 +0000">
-		<title>New: Our Scottish Hotel at... </title>
-		<desc>...Christmas: The festive season comes to Cromlix as the team race to transform the hotel for a spectacular Hogmanay before a five-month closure begins and the builders take over. (Ep3/3)</desc>
-		<icon src="https://ic.c4assets.com/vps/meet-the-murrays-a-very-scottish-hotel-com/D22AEEE7-34F2-4D66-81315C089B8FF9AB.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220210000 +0000" stop="20261220233000 +0000">
-		<title>Die Hard 2</title>
-		<desc>(1990) Thriller with Bruce Willis. Cop John McClane is in trouble at Washington's Dulles Airport, where an ex-CIA renegade plans to free a South American drugs baron.</desc>
-		<icon src="https://ic.c4assets.com/vps/die-hard-2/74F7DD94-4F82-455C-BF85B2A99EC2F152.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261220233000 +0000" stop="20261221020000 +0000">
-		<title>Bridge of Spies</title>
-		<desc>(2015) Tom Hanks and Mark Rylance star in Steven Spielberg's Cold War spy drama. After gaining notoriety for defending a Soviet spy, a US lawyer then tries to free a CIA pilot.</desc>
-		<icon src="https://ic.c4assets.com/vps/bridge-of-spies/0135F077-D568-466E-8746AB64ED75CD3D.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261221020000 +0000" stop="20261221025000 +0000">
-		<title>Ramsay's 24 Hours to Hell and Back</title>
-		<desc>Vasi's Restaurant and Bar: Gordon visits a family-owned eatery in Waterbury, Connecticut, to remodel the dated interior into an inviting Mediterranean seaside taverna. (S2 Ep3)</desc>
-		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-2/episode-3/db5dd3f3-076d-4572-a378-d8bffcdeb84f.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261221025000 +0000" stop="20261221034500 +0000">
-		<title>Grand Designs</title>
-		<desc>Jon and Noreen dreamt of living in a giant treehouse in Gloucestershire. But three years into the build, the money ran out. Are they finally living up in the trees?</desc>
-		<icon src="https://ic.c4assets.com/brands/grand-designs/series-24/episode-8/fe5aedb1-bad6-4d9d-be16-3fa91425e310.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261221034500 +0000" stop="20261221035500 +0000">
-		<title>Find It, Fix It, Flog It</title>
-		<desc>In the Welsh Valleys, sisters Carly and Holly ask Henry Cole and Simon O'Brien to dig out some treasure from their father's unwanted collection of furniture.</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261221035500 +0000" stop="20261221042000 +0000">
-		<title>The Simpsons</title>
-		<desc>The Day the Violence Died: Bart and Lisa help a homeless man (guest star Kirk Douglas), who claims that he invented Itchy &amp; Scratchy, to sue the programme makers. (S7 Ep18/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261221042000 +0000" stop="20261221044500 +0000">
-		<title>The Simpsons</title>
-		<desc>Bart the Fink: Bart gets Krusty the Clown busted for tax evasion. Then Krusty disappears in a mysterious plane crash... (S7 Ep15/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261221044500 +0000" stop="20261221051000 +0000">
-		<title>The Simpsons</title>
-		<desc>Any Given Sundance: The Simpsons are embarrassed when Lisa's candid home movie about the family is entered into the Sundance Film Festival. (S19 Ep18/20)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261221051000 +0000" stop="20261221053500 +0000">
-		<title>The Simpsons</title>
-		<desc>Lisa the Iconoclast: Lisa discovers that Springfield's founder was a murderous pirate who tried to assassinate George Washington and decides to tell everyone the truth. (S7 Ep16/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="C4" start="20261221053500 +0000" stop="20261221060000 +0000">
-		<title>The Simpsons</title>
-		<desc>Homer the Smithers: When Smithers goes on holiday, he worries that Mr Burns will replace him permanently. So he finds the worst possible person to fill in for him: Homer. (S7 Ep17/25)</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
 	<programme channel="C4" start="20261221060000 +0000" stop="20261221062500 +0000">
 		<title>Cheers</title>
 		<desc>Uncle Sam Wants You: Rebecca's at a crossroads and attends job interviews. Sam wants to be a father and gets an unusual suggestion about who the mother of his child should be. (S9 Ep25/25)</desc>
@@ -1024,165 +894,120 @@
 		<desc>King-Size Homer: Homer tries to put on enough weight to be classified as disabled so that he can work from home. (S7 Ep7/25)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="E4" start="20261220060000 +0000" stop="20261220071000 +0000">
-		<title>Hollyoaks Omnibus</title>
-		<desc>Dee Dee needs to get something off her chest. Cleo has a heartbreaking decision to make. And it's the Hollyoaks High staff Christmas party, but can Sienna find a last-minute venue?</desc>
-		<icon src="https://ic.c4assets.com/vps/hollyoaks-xxxiv-omnibus-2026/B9FE3A82-ADFB-4D77-AAEC99C6D1A747A8.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220071000 +0000" stop="20261220072500 +0000">
-		<title>Rude(ish) Tube Shorts</title>
-		<desc>Cheeky clips from Rude Tube's naughty little sister Rude(ish) Tube, featuring weddings, space and sci-fi fans.</desc>
+	<programme channel="C4" start="20261227061500 +0000" stop="20261227064000 +0000">
+		<title>The Simpsons</title>
+		<desc>Mother Simpson: Homer's long-lost mother (guest star Glenn Close) turns up on the run from the police. (S7 Ep8/25)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="E4" start="20261220072500 +0000" stop="20261220075500 +0000">
-		<title>Modern Family</title>
-		<desc>The Closet Case: Phil helps Haley convince Claire to allow Dylan to move in temporarily, but when he sees how intimate living together means, he has second thoughts. (S7 Ep3)</desc>
-		<icon src="https://ic.c4assets.com/brands/modern-family/series-7/episode-3/d0a3b7f4-0dfc-4822-a12f-901f5daafa05.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220075500 +0000" stop="20261220082500 +0000">
-		<title>Modern Family</title>
-		<desc>She Crazy: Phil is excited about project 'hatch the duck eggs', and even builds a whole habitat for them, but no one else seems as keen about the project. (S7 Ep4)</desc>
-		<icon src="https://ic.c4assets.com/brands/modern-family/series-7/episode-4/3afa0a95-123a-44a8-a183-980f1f54a864.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220082500 +0000" stop="20261220085500 +0000">
-		<title>Modern Family</title>
-		<desc>The Verdict: Claire is excited about giving Haley and Alex a great time on Bring Your Daughter to Work Day, but the staff don't make it easy. Gloria is thrilled to be on jury duty. (S7 Ep5)</desc>
-		<icon src="https://ic.c4assets.com/brands/modern-family/series-7/episode-5/fce482fc-ebc0-444e-ace8-8fb2a3cb1c24.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220085500 +0000" stop="20261220092500 +0000">
-		<title>Modern Family</title>
-		<desc>The More You Ignore Me: Claire and Phil have their hands full when Luke gets arrested for driving without a licence, and then they catch Alex sneaking out of a liquor store. (S7 Ep6)</desc>
-		<icon src="https://ic.c4assets.com/brands/modern-family/series-7/episode-6/5c5fb279-21f6-498d-8239-13893e58cf8d.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220092500 +0000" stop="20261220095500 +0000">
-		<title>The Fresh Prince of Bel-Air</title>
-		<desc>The Way We Were: The children reminisce as Phil and Vivian prepare to renew their marriage vows for their 25th anniversary. (S3 Ep23/24)</desc>
-		<icon src="https://ic.c4assets.com/vps/fresh-prince-of-bel-air-the-yr-3/80615C29-F403-48F0-95724C0F8564734C.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220095500 +0000" stop="20261220102500 +0000">
-		<title>The Fresh Prince of Bel-Air</title>
-		<desc>Six Degrees of Graduation: In order to pass his music class, Will has to sing at the graduation ceremony, dressed as a sunflower, in front of his friends and family... (S3 Ep24/24)</desc>
-		<icon src="https://ic.c4assets.com/vps/fresh-prince-of-bel-air-the-yr-3/80615C29-F403-48F0-95724C0F8564734C.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220102500 +0000" stop="20261220105500 +0000">
-		<title>The Fresh Prince of Bel-Air</title>
-		<desc>Where There's a Will, There's a Way (Part 1/2): Will and Carlton move into their own apartment to begin their first year of college and immediately throw a party. (S4 Ep1/26)</desc>
-		<icon src="https://ic.c4assets.com/vps/fresh-prince-of-bel-air-the-yr-4/DE8519DD-DACD-457C-87B9EF6FDBF27365.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220105500 +0000" stop="20261220112500 +0000">
-		<title>The Fresh Prince of Bel-Air</title>
-		<desc>Where There's a Will, There's a Way (Part 2/2): Will and Carlton get kicked out of their apartment. And Trevor's marriage proposal to Hilary on live TV doesn't quite go to plan. (S4 Ep2/26)</desc>
-		<icon src="https://ic.c4assets.com/vps/fresh-prince-of-bel-air-the-yr-4/DE8519DD-DACD-457C-87B9EF6FDBF27365.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220112500 +0000" stop="20261220115500 +0000">
-		<title>The Fresh Prince of Bel-Air</title>
-		<desc>All Guts, No Glory: Will withdraws from his college philosophy class because it's too difficult but soon regrets his decision. (S4 Ep3/26)</desc>
-		<icon src="https://ic.c4assets.com/vps/fresh-prince-of-bel-air-the-yr-4/DE8519DD-DACD-457C-87B9EF6FDBF27365.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220115500 +0000" stop="20261220125500 +0000">
-		<title>Ramsay's Hotel Hell</title>
-		<desc>Angler's Lodge: Gordon Ramsay visits Angler's Lodge in Idaho, a stunning venue whose owners have been struck by family tragedy. Can he rescue the broken business? (S3 Ep1)</desc>
-		<icon src="https://ic.c4assets.com/brands/ramsays-hotel-hell/series-3/episode-1/9aab52d1-3208-4ed8-b2ad-a11239c484eb.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220125500 +0000" stop="20261220135000 +0000">
-		<title>Ramsay's Hotel Hell</title>
-		<desc>Vienna Inn: Gordon checks in to the Vienna Inn, an Austrian-themed hotel and restaurant in Massachusetts, where business isn't what it used to be. Can he keep their doors open? (S3 Ep2)</desc>
-		<icon src="https://ic.c4assets.com/brands/ramsays-hotel-hell/series-3/episode-2/71896a9c-bfed-4f69-9cd3-5b65d83d161a.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220135000 +0000" stop="20261220142500 +0000">
+	<programme channel="C4" start="20261227064000 +0000" stop="20261227070500 +0000">
 		<title>The Simpsons</title>
-		<desc>Lisa vs. Malibu Stacey: Lisa decides Malibu Stacey dolls set a bad example to girls, so she pleads with their creator, Stacy Lovell (Kathleen Turner), to design an alternative. (S5 Ep14/22)</desc>
+		<desc>Sideshow Bob's Last Gleaming: Sideshow Bob escapes from prison - again - and threatens to blow up the Springfield air show. (S7 Ep9/25)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="E4" start="20261220142500 +0000" stop="20261220145000 +0000">
+	<programme channel="C4" start="20261227070500 +0000" stop="20261227073000 +0000">
+		<title>Everybody Loves Raymond</title>
+		<desc>Baggage: Ray and Debra get involved in a two-week battle of wills over who's responsible for putting away a suitcase. (S7 Ep22)</desc>
+		<icon src="https://ic.c4assets.com/brands/everybody-loves-raymond/series-7/episode-22/ebc2ac3c-8fcb-4028-9464-20974bacca60.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227073000 +0000" stop="20261227075500 +0000">
+		<title>Everybody Loves Raymond</title>
+		<desc>The Bachelor Party: Debra and Marie make Raymond feel guilty when they find out that the bachelor party he hosted for Robert was a huge disappointment. (S7 Ep23)</desc>
+		<icon src="https://ic.c4assets.com/brands/everybody-loves-raymond/series-7/episode-23/b8abaf0f-bc22-4ae3-9b35-531f05c451dd.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227075500 +0000" stop="20261227082500 +0000">
+		<title>Everybody Loves Raymond</title>
+		<desc>Robert's Wedding (Part 1/2): Robert's suspicious of Peter's attempts to bury the hatchet, prompting him to ask Ray to keep an eye on him. (S7 Ep24)</desc>
+		<icon src="https://ic.c4assets.com/brands/everybody-loves-raymond/series-7/episode-24/a0f9e20a-26e0-4946-a202-05384da6b9de.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227082500 +0000" stop="20261227093000 +0000">
+		<title>Chateau DIY at Christmas</title>
+		<desc>Nick and Nicole are in a festive frenzy as they finish their grand dining room. Jane and Rory prepare the stables for a special guest. Ashley and Terry spread chocolatey cheer! (S5 Ep4/5)</desc>
+		<icon src="https://ic.c4assets.com/vps/chateau-diy-christmas-series-10/C199B919-B85A-4656-A5F50529D7B32DDB.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227093000 +0000" stop="20261227123000 +0000">
+		<title>Sunday Brunch</title>
+		<desc>Simon Rimmer is joined by guest co-host Denise Van Outen. Tim Vine talks about his comedy tour. Reverend Kate Bottley chats about her book. Plus: Antonia Thomas, and music from Dave Lofts.</desc>
+		<icon src="https://ic.c4assets.com/vps/sunday-brunch/3A2162EF-ED57-48FD-96C2ED73D12DC232.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227123000 +0000" stop="20261227125500 +0000">
 		<title>The Simpsons</title>
-		<desc>Deep Space Homer: NASA recruit Homer and Barney to make the organisation more appealing to the common man. When Barney has too much to drink, Homer is chosen to go into space. (S5 Ep15/22)</desc>
+		<desc>Simpsons Roasting on an Open Fire: Marge has to spend the family's Christmas money on getting Bart's tattoo removed. So Homer gets a job as Santa but bets his wages on a dog... (S1 Ep1/13)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="E4" start="20261220145000 +0000" stop="20261220152500 +0000">
-		<title>The Simpsons</title>
-		<desc>Homer Loves Flanders: Homer realises that he likes Flanders and starts to hang around with him all the time. Unfortunately, Flanders realises that he's not so keen on Homer... (S5 Ep16/22)</desc>
+	<programme channel="C4" start="20261227125500 +0000" stop="20261227151000 +0000">
+		<title>Twister</title>
+		<desc>(1996) Helen Hunt, Bill Paxton and Philip Seymour Hoffman star in writer Michael Crichton's tornado-chasing action adventure about a bunch of clever misfits hunting the perfect storm.</desc>
+		<icon src="https://ic.c4assets.com/vps/twister-1996/98B0D5BB-B3EF-423F-915393F08D4583DD.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227151000 +0000" stop="20261227152000 +0000">
+		<title>Channel 4 News</title>
+		<desc>Channel 4's flagship news programme. Including the weather.</desc>
+		<icon src="https://ic.c4assets.com/vps/channel-4-news/B81EC798-A92D-4977-900910B1EDB05E82.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227152000 +0000" stop="20261227163500 +0000">
+		<title>Festive Pottery Throw Down 2026</title>
+		<desc>Prepare for a 'clayride' as Gareth Malone, John Thomson, Mutya Buena and Sally Phillips make elf workshops and Christmas pudding bowls. Who'll sleigh the clay to be crowned winner?</desc>
+		<icon src="https://ic.c4assets.com/vps/the-great-pottery-throwdown-xmas-2026/A1A7C7CB-4123-4CF6-8521E7F57806C3A2.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227163500 +0000" stop="20261227175500 +0000">
+		<title>The Great Christmas Bake Off 2026</title>
+		<desc>Comedians Ed Gamble, Michelle de Swarte, Adam Hills, David O'Doherty and Harriet Kemsley enter the festive tent to make pastry crackers, biscuit portraits and a nostalgic cake.</desc>
+		<icon src="https://ic.c4assets.com/vps/the-great-british-bake-off-christmas-special-series-10/A4648972-724E-45A8-B18649C236AD8D5A.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227175500 +0000" stop="20261227200000 +0000">
+		<title>Uncharted</title>
+		<desc>(2022) Going-for-gold action. Tom Holland and Mark Wahlberg compare abs as they scour the globe for an olde explorer's lost gold. The heat is on. The time is right. Only the best survive.</desc>
+		<icon src="https://ic.c4assets.com/vps/uncharted-2022/B9F38C82-DCD9-4A26-A192FC40214C6473.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227200000 +0000" stop="20261227224500 +0000">
+		<title>Kingdom of the Planet of the Apes</title>
+		<desc>(2024) Epic sci-fi sequel. Apes are now the Earth's dominant species, ruled by the warlike king Proximus, who's desperate to get his paws on a vault full of ancient human weapons.</desc>
+		<icon src="https://ic.c4assets.com/vps/kingdom-of-the-planet-of-the-apes-2024/961D0C5A-9E82-41DE-93BE5CDC9DB0E1E8.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261227224500 +0000" stop="20261228005000 +0000">
+		<title>The Adjustment Bureau</title>
+		<desc>(2011) Romance meets sci-fi thriller. Matt Damon and Emily Blunt star as a politician and a dancer who begin to suspect that a shadowy group of men are interfering with their lives.</desc>
+		<icon src="https://ic.c4assets.com/vps/adjustment-bureau-the/C0BFF413-C879-499D-87C7BF74E7A6772D.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261228005000 +0000" stop="20261228014500 +0000">
+		<title>First Dates at Christmas</title>
+		<desc>Will Natalie find a bearded rugby hunk at Christmas? Can singer Linda get her love life back in tune? Is a David Bowie impersonator a hero? And there's a big moment under the mistletoe.</desc>
+		<icon src="https://ic.c4assets.com/vps/first-dates-series-11-x-2-christmas-specials-tx20-natalie-and-anthony/BC7023EF-31ED-4C6C-94EDEDDD5494E3B6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261228014500 +0000" stop="20261228025000 +0000">
+		<title>Bill Bailey: Larks in Transit</title>
+		<desc>Bill becomes the first British comedian to tread the boards of the Royal Opera House as he goes down the rabbit hole with Google reviews of Poundland, and Samuel Pepys in the modern age.</desc>
+		<icon src="https://ic.c4assets.com/vps/bill-bailey-larks-in-transit/5CB7D0E4-1E1A-4AB9-873FCD039364B802.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261228025000 +0000" stop="20261228034000 +0000">
+		<title>Ramsay's Kitchen Nightmares USA</title>
+		<desc>Charlie's: Gordon Ramsay visits Italian bistro Charlie's, where the pasta's soggy, the lasagne's a liability and the chef can't even cook a meatball. (S5 Ep10)</desc>
+		<icon src="https://ic.c4assets.com/brands/ramsays-kitchen-nightmares-usa/series-5/episode-13/2c6e288b-eaf2-43c7-8be1-63fb78ba05ae.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261228034000 +0000" stop="20261228043500 +0000">
+		<title>Grand Designs</title>
+		<desc>Retired racehorse breeder John builds a million-pound, high-tech, accessible glass pavilion with a wildlife garden for him and his wife Helen, whose mobility was badly affected by a stroke.</desc>
+		<icon src="https://ic.c4assets.com/brands/grand-designs/series-23/episode-4/02407542-965a-4879-81d5-9e62367ffba2.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="C4" start="20261228043500 +0000" stop="20261228050000 +0000">
+		<title>A Place in the Sun</title>
+		<desc>Penny wants to make a permanent move to the Spanish sunshine and run her business from a new home in Málaga. Can Laura Hamilton find the perfect place for her £120,000 budget?</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="E4" start="20261220152500 +0000" stop="20261220155000 +0000">
+	<programme channel="C4" start="20261228050000 +0000" stop="20261228052500 +0000">
 		<title>The Simpsons</title>
-		<desc>Bart Gets an Elephant: Bart wins an elephant, but Homer can't afford its upkeep and decides to sell it to an ivory dealer... (S5 Ep17/22)</desc>
+		<desc>Mother Simpson: Homer's long-lost mother (guest star Glenn Close) turns up on the run from the police. (S7 Ep8/25)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="E4" start="20261220155000 +0000" stop="20261220162500 +0000">
+	<programme channel="C4" start="20261228052500 +0000" stop="20261228055000 +0000">
 		<title>The Simpsons</title>
-		<desc>Burns' Heir: When Bart wins a competition to become Mr Burns' heir, he must choose between his boring family and the rich, over-indulgent power plant owner... (S5 Ep18/22)</desc>
+		<desc>Sideshow Bob's Last Gleaming: Sideshow Bob escapes from prison - again - and threatens to blow up the Springfield air show. (S7 Ep9/25)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="E4" start="20261220162500 +0000" stop="20261220165000 +0000">
+	<programme channel="C4" start="20261228055000 +0000" stop="20261228061500 +0000">
 		<title>The Simpsons</title>
-		<desc>Hungry Hungry Homer: Homer goes on hunger strike when he discovers that the Springfield Isotopes baseball team are planning to move to Albuquerque. (S12 Ep15/21)</desc>
-		<icon src="https://ic.c4assets.com/brands/the-simpsons/9bf1784f-73a2-47ae-94c9-118483974839.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220165000 +0000" stop="20261220172000 +0000">
-		<title>The Simpsons</title>
-		<desc>Bye Bye Nerdy: When she gets bullied by a new girl at school, Lisa discovers that there's a 'nerd scent' that attracts bullies to nerds. So she invents an antidote. (S12 Ep16/21)</desc>
+		<desc>King-Size Homer: Homer tries to put on enough weight to be classified as disabled so that he can work from home. (S7 Ep7/25)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220172000 +0000" stop="20261220184000 +0000">
-		<title>The Great Festive Bake Off</title>
-		<desc>More merry bakers from Bake Off past - Benjamina, Rav, Rob and Sandy - join Paul, Prue, Noel and Sandi for a winter-wonderland-themed challenge.</desc>
-		<icon src="https://ic.c4assets.com/brands/the-great-british-bake-off/series-2017/episode-2/8efcef0f-9f2d-4690-be8b-6fbd509b469d.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220184000 +0000" stop="20261220210000 +0000">
-		<title>The Day After Tomorrow</title>
-		<desc>(2004) Tense sci-fi thriller starring Dennis Quaid and Jake Gyllenhaal. Can a scientist save his son from a sudden climatic catastrophe?</desc>
-		<icon src="https://ic.c4assets.com/vps/day-after-tomorrow-the/0A09C08F-9794-44DA-A75FA10D4A201935.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220210000 +0000" stop="20261220220000 +0000">
-		<title>Gogglebox</title>
-		<desc>The Goggleboxers check out all the best TV from early 2025 in this special episode. (S25 Ep16)</desc>
-		<icon src="https://ic.c4assets.com/vps/gogglebox-series-25/B3432977-012F-46BB-945138E8D916E0B5.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220220000 +0000" stop="20261220230500 +0000">
-		<title>Big Fat Quiz: Best Bits</title>
-		<desc>From James Corden and Sean Lock to Rose Matafeo and Jonathan Ross, this special episode looks back on 20 years of Big Fat Quizzing with Jimmy Carr and some dazzling dream-team duos. (Ep1/4)</desc>
-		<icon src="https://ic.c4assets.com/vps/the-big-fat-quiz---compilations/B9ADE2FB-45C1-43BC-A7078079646795EC.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220230500 +0000" stop="20261220234000 +0000">
-		<title>The Inbetweeners</title>
-		<desc>Night Out in London: Will decides that the lads should be 'the boys who go to clubs'. They head to the West End, meeting aggressive bouncers and angry bus passengers. (S2 Ep4/6)</desc>
-		<icon src="https://ic.c4assets.com/brands/the-inbetweeners/series-2/episode-4/ca962332-2d69-442e-b6cf-d75513e89d30.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261220234000 +0000" stop="20261221001000 +0000">
-		<title>The Inbetweeners</title>
-		<desc>The Duke of Edinburgh Awards: Will is asked to co-ordinate the school's Duke of Edinburgh Award scheme and immediately turns the situation to his advantage. (S2 Ep5/6)</desc>
-		<icon src="https://ic.c4assets.com/brands/the-inbetweeners/series-2/episode-5/c7166f68-7393-47ee-be2a-67ceb185ecf0.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261221001000 +0000" stop="20261221011500 +0000">
-		<title>Naked Attraction</title>
-		<desc>Jessica, who's 28, is a real-life Bridget Jones who wants the perfect man to bring out her naughty side. Opera singer Clare, who's 21, seeks someone who hits all the right notes. (S7 Ep3)</desc>
-		<icon src="https://ic.c4assets.com/brands/naked-attraction/series-7/episode-3/1a40b2ea-8288-43cb-bb46-58433ccda2bb.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261221011500 +0000" stop="20261221022000 +0000">
-		<title>Gogglebox</title>
-		<desc>The Goggleboxers check out all the best TV from early 2025 in this special episode. (S25 Ep16)</desc>
-		<icon src="https://ic.c4assets.com/vps/gogglebox-series-25/B3432977-012F-46BB-945138E8D916E0B5.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261221022000 +0000" stop="20261221031500 +0000">
-		<title>Gogglebox</title>
-		<desc>On the 'Box this time: The Assembly, Genius Game, The Piano, Scam Interceptors, The Americas, and Married at First Sight Australia. (S25 Ep12)</desc>
-		<icon src="https://ic.c4assets.com/vps/gogglebox-series-25/7DA12C9F-4833-49CA-930D3797C847A783.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261221031500 +0000" stop="20261221041000 +0000">
-		<title>First Dates</title>
-		<desc>Stu lost his sight 13 years ago; he hopes to meet a feisty redhead. Wrestler Lewis returns to the restaurant. His first visit was dramatic; will love run more smoothly with Lauren? (S9 Ep4)</desc>
-		<icon src="https://ic.c4assets.com/brands/first-dates/series-8/episode-16/7f5084db-fc2b-4f8e-b05a-dddbccfa935e.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261221041000 +0000" stop="20261221043500 +0000">
-		<title>The Goldbergs</title>
-		<desc>Bevy's Big Murder Mystery Party: Beverly's first murder mystery party takes a surprising turn. And Erica struggles to pick a major. (S8 Ep8)</desc>
-		<icon src="https://ic.c4assets.com/brands/the-goldbergs/series-8/episode-8/39035dc0-4508-47b8-8255-e17419688c62.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="E4" start="20261221043500 +0000" stop="20261221060000 +0000">
-		<title>Hollyoaks Omnibus</title>
-		<desc>Dee Dee needs to get something off her chest. Cleo has a heartbreaking decision to make. And it's the Hollyoaks High staff Christmas party, but can Sienna find a last-minute venue?</desc>
-		<icon src="https://ic.c4assets.com/vps/hollyoaks-xxxiv-omnibus-2026/B9FE3A82-ADFB-4D77-AAEC99C6D1A747A8.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="E4" start="20261221060000 +0000" stop="20261221063000 +0000">
 		<title>Hollyoaks</title>
@@ -2249,130 +2074,165 @@
 		<desc>Kings Blu Jam: With debts mounting, and a 'toxic' dynamic between owner Connie and her manager and daughter Justin, can Gordon turn things around at Kings Blu Jam Café in Texas? (S9 Ep6)</desc>
 		<icon src="https://ic.c4assets.com/vps/kitchen-nightmares-usa-yr-9/C70C8554-1A97-4003-B07A4C6C6A71A309.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220085500 +0000" stop="20261220100000 +0000">
-		<title>George Clarke's Amazing Spaces</title>
-		<desc>George Clarke looks back at some amazing spaces, including a bus with a retractable roof, and a futuristic house with a living room hidden under the bed.</desc>
+	<programme channel="E4" start="20261227060000 +0000" stop="20261227071000 +0000">
+		<title>Hollyoaks Omnibus</title>
+		<desc>It's Christmas in Hollyoaks. Tony's in for a shock, Dee Dee's torn between her head and her heart, and Warren tries to make Sebastian's dreams come true. Meanwhile, tensions are brewing...</desc>
+		<icon src="https://ic.c4assets.com/vps/hollyoaks-xxxiv-omnibus-2026/2FCEFBA0-8C8B-4075-8714798DC0D9F1FD.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="E4" start="20261227071000 +0000" stop="20261227072500 +0000">
+		<title>Rude(ish) Tube Shorts</title>
+		<desc>Rude Tube's naughty little sister presents a man pretending to be a walrus, an incredible downhill bike run and some computer keyboard hurling.</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220100000 +0000" stop="20261220110000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Manuel and his son Marvyn are looking for the perfect holiday home in Alicante for their whole family to enjoy. Can Leah Charles-King deliver the dream with their £130k budget?</desc>
-		<icon src="https://ic.c4assets.com/vps/a-place-in-the-sun-2022/EAA0E949-9F09-43E6-B1AF0688362C5C18.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227072500 +0000" stop="20261227075500 +0000">
+		<title>The Fresh Prince of Bel-Air</title>
+		<desc>Blood Is Thicker Than Mud: Will and Carlton are given humiliating tasks as part of their college fraternity initiation. (S4 Ep8/26)</desc>
+		<icon src="https://ic.c4assets.com/vps/fresh-prince-of-bel-air-the-yr-4/DE8519DD-DACD-457C-87B9EF6FDBF27365.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220110000 +0000" stop="20261220120000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Carol and David are making their dream of buying a home in Valencia a reality. They've already sold up in the UK, so the pressure's on to find the one for £225k.</desc>
-		<icon src="https://ic.c4assets.com/vps/a-place-in-the-sun-2022---murcia/7EBF35D9-AE2A-4F63-A2597AFE695E2E19.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227075500 +0000" stop="20261227082500 +0000">
+		<title>The Fresh Prince of Bel-Air</title>
+		<desc>Home Is Where the Heart Attack Is: After struggling to lose weight, Uncle Phil has a heart attack while eating a cheeseburger that he bribed Will to buy for him. (S4 Ep10/26)</desc>
+		<icon src="https://ic.c4assets.com/vps/fresh-prince-of-bel-air-the-yr-4/DE8519DD-DACD-457C-87B9EF6FDBF27365.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220120000 +0000" stop="20261220130000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Keen golfers John and Adele want the perfect Spanish holiday home in Murcia. Can Ben Hillman chip in with a par-fect option for their budget of £100k?</desc>
-		<icon src="https://ic.c4assets.com/vps/a-place-in-the-sun-2022/80A30C25-4644-41AD-A63EBE2389890ACA.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227082500 +0000" stop="20261227085500 +0000">
+		<title>The Fresh Prince of Bel-Air</title>
+		<desc>Take My Cousin... Please: Will attempts to set up his divorced professor with Hilary in order to get better grades. (S4 Ep11/26)</desc>
+		<icon src="https://ic.c4assets.com/vps/fresh-prince-of-bel-air-the-yr-4/DE8519DD-DACD-457C-87B9EF6FDBF27365.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220130000 +0000" stop="20261220140000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Liz dreams of owning a holiday home in her favourite part of Catalunya: Sitges. Will any of Jasmine Harman's options for £180k impress her enough to make an offer?</desc>
-		<icon src="https://ic.c4assets.com/vps/a-place-in-the-sun-2022/59749BB3-F1BB-4EC8-BFD0D02372F78E39.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227085500 +0000" stop="20261227095500 +0000">
+		<title>Ramsay's Kitchen Nightmares USA</title>
+		<desc>Iberville: The Nightmare Continues: Gordon's still helping Iberville Cuisine, in New Orleans' French Quarter. Will the staff walk out and implement their plan B? (S9 Ep2)</desc>
+		<icon src="https://ic.c4assets.com/vps/kitchen-nightmares-usa-yr-9/7E80C169-BB5E-4560-8D336684FA7C64D7.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220140000 +0000" stop="20261220150000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Maria and Paul dream of owning a home away from home in the Andalucian countryside, where they can escape from the English winters. Can Craig Rowe find the one for their budget of £270k?</desc>
-		<icon src="https://ic.c4assets.com/brands/a-place-in-the-sun/series-17/episode-95/154cffec-cd0e-4cde-8e83-932bd6b73f71.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227095500 +0000" stop="20261227105500 +0000">
+		<title>Ramsay's Kitchen Nightmares USA</title>
+		<desc>Voleo's: Gordon tries to revamp Voleo's Seafood Restaurant, a family-run restaurant in Westwego, Louisiana, that's been struggling since Hurricane Ida in 2021. (S9 Ep3)</desc>
+		<icon src="https://ic.c4assets.com/vps/kitchen-nightmares-usa-yr-9/E59E18BB-2129-41FF-AA43110E299EA394.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220150000 +0000" stop="20261220155000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Simon and Lawrence are looking for a holiday home in the peaceful Charente region of France. Can Jasmine Harman find the spacious, traditional-style property they desire for their £100k?</desc>
+	<programme channel="E4" start="20261227105500 +0000" stop="20261227115000 +0000">
+		<title>Ramsay's Kitchen Nightmares USA</title>
+		<desc>Kindred: In New Orleans, Gordon helps Kindred, a vegan restaurant grappling with delusion, disorganisation, a hoarder owner and a cook from hell. (S9 Ep4)</desc>
+		<icon src="https://ic.c4assets.com/vps/kitchen-nightmares-usa-yr-9/E25B2B4E-C34A-4BEE-B659C248998EC50A.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="E4" start="20261227115000 +0000" stop="20261227125000 +0000">
+		<title>Ramsay's Kitchen Nightmares USA</title>
+		<desc>Verdict: In New Orleans, Gordon Ramsay visits family-run restaurant The Verdict, where the owner's 'evil' mother and chef frequently loses control of the kitchen - and her temper. (S9 Ep7)</desc>
+		<icon src="https://ic.c4assets.com/vps/kitchen-nightmares-usa-yr-9/52DD0416-C10B-4307-B6461A7B565F62AD.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="E4" start="20261227125000 +0000" stop="20261227132500 +0000">
+		<title>The Snowman</title>
+		<desc>Raymond Briggs's classic animated tale of a little boy's snowman who comes to life and whisks him off to the North Pole for an adventure.</desc>
+		<icon src="https://ic.c4assets.com/vps/the-snowman/7a429c18-578e-48e7-9b50-01357f8b68ec.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="E4" start="20261227132500 +0000" stop="20261227135500 +0000">
+		<title>Mog's Christmas</title>
+		<desc>Family animation. The Thomas family's cat Mog is feeling ignored on Christmas Eve, so she decides to spend the night on the roof. With the voices of Benedict Cumberbatch and Claire Foy.</desc>
+		<icon src="https://ic.c4assets.com/vps/mogs-christmas/c01c0016-9cd7-4347-837c-89c99b9df894.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="E4" start="20261227135500 +0000" stop="20261227142500 +0000">
+		<title>Mog's Bad Thing</title>
+		<desc>Judith Kerr's beloved story comes to life at Christmas. The Thomas family are hosting a cat show. It's Mog's time to shine. But when Mog does a 'bad thing', can the show go on without her?</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220155000 +0000" stop="20261220162000 +0000">
-		<title>Come Dine with Me</title>
-		<desc>Norwich. Mind reader and magician 'the Amazing' Anthony hopes to wow his guests with dishes close to his heart. Does he have the magic touch? (Ep1/5)</desc>
-		<icon src="https://ic.c4assets.com/brands/come-dine-with-me/series-48/episode-1/f9736703-24be-4bbf-891d-d5eb0623f2c8.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227142500 +0000" stop="20261227145500 +0000">
+		<title>The Simpsons</title>
+		<desc>Bart Gets an Elephant: Bart wins an elephant, but Homer can't afford its upkeep and decides to sell it to an ivory dealer... (S5 Ep17/22)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220162000 +0000" stop="20261220165000 +0000">
-		<title>Come Dine with Me</title>
-		<desc>Norwich. Cleaner Hannah hopes to wipe the floor with her rivals, with a night of glitz, glam and great grub. Can she sweep up the £1000 prize? (Ep2/5)</desc>
-		<icon src="https://ic.c4assets.com/brands/come-dine-with-me/series-48/episode-2/caadf64c-7c2a-4d26-8c99-f4748297b14b.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227145500 +0000" stop="20261227152500 +0000">
+		<title>The Simpsons</title>
+		<desc>Burns' Heir: When Bart wins a competition to become Mr Burns' heir, he must choose between his boring family and the rich, over-indulgent power plant owner... (S5 Ep18/22)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220165000 +0000" stop="20261220172000 +0000">
-		<title>Come Dine with Me</title>
-		<desc>Norwich. Service manager and Adele superfan Jess plans a menu of nutritious nosh, and asks everyone to come dressed as their favourite singer. But will her guests go easy on her? (Ep3/5)</desc>
-		<icon src="https://ic.c4assets.com/brands/come-dine-with-me/series-48/episode-3/fa84b8aa-d3fe-49ee-a717-4688c5f56bbf.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227152500 +0000" stop="20261227155500 +0000">
+		<title>The Simpsons</title>
+		<desc>Sweet Seymour Skinner's Baadasssss Song: Bart gets Principal Skinner sacked and Flanders takes over at the school. Out of work, Skinner befriends his erstwhile nemesis Bart. (S5 Ep19/22)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220172000 +0000" stop="20261220175500 +0000">
-		<title>Come Dine with Me</title>
-		<desc>Norwich. Hairdresser Sarah's confident that her menu of family favourites will be a cut above the rest. But will ghostly conversations make her guests curl up and dye? (Ep4/5)</desc>
-		<icon src="https://ic.c4assets.com/brands/come-dine-with-me/series-48/episode-4/9cdfc3c2-55f7-4740-87c3-4e3ea6abc4ed.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227155500 +0000" stop="20261227162500 +0000">
+		<title>The Simpsons</title>
+		<desc>The Boy Who Knew Too Much: Bart is witness when Mayor Quimby's nephew is falsely accused of assaulting a French butler. But to testify, he has to admit to skipping school... (S5 Ep20/22)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220175500 +0000" stop="20261220182500 +0000">
-		<title>Come Dine with Me</title>
-		<desc>Norwich. Surgeon and foodie Luke hopes to impress with a menu full of flavour, quality and skill. But will his scallops, Sri Lankan curry and tarte Tatin be too much to stomach? (Ep5/5)</desc>
-		<icon src="https://ic.c4assets.com/brands/come-dine-with-me/series-48/episode-5/ec1b75a9-ffcb-41a5-98a7-a4588bd51bad.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227162500 +0000" stop="20261227165500 +0000">
+		<title>The Simpsons</title>
+		<desc>Lady Bouvier's Lover: Grampa and Mr Burns compete for the affections of Marge's mum. (S5 Ep21/22)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220182500 +0000" stop="20261220185500 +0000">
-		<title>Four in a Bed</title>
-		<desc>The competition commences at Churchill's Hotel in Barnsley, run by Jeff and Vicky. Their ethos is luxury for less, but will their first-ever breakfast service damage their chances?</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-16/episode-56/f9c612de-ef64-441c-a91e-e8310f634992.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227165500 +0000" stop="20261227172500 +0000">
+		<title>The Simpsons</title>
+		<desc>Secrets of a Successful Marriage: Homer teaches a marriage guidance class but divulges a load of secrets about Marge and ends up in the doghouse. Or the tree house, at least. (S5 Ep22/22)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220185500 +0000" stop="20261220192500 +0000">
-		<title>Four in a Bed</title>
-		<desc>Danni and Graham host at Darnells' Farm Luxury Glamping in Herefordshire. Will luxury lodgings and a race through a maze win them the week?</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-16/episode-57/bd4ab07c-3f35-4662-bb08-91cbf4bd3326.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227172500 +0000" stop="20261227175500 +0000">
+		<title>The Simpsons</title>
+		<desc>The Two Mrs Nahasapeemapetilons: Marge agrees to pretend to be Apu's wife when his mother visits to set up his arranged marriage, and Homer moves into the Retirement Castle.</desc>
+		<icon src="https://ic.c4assets.com/vps/coronavirus-imagery-simpsons-the-year-4-year-9---the-two-mrs.-nahasapeemapetilons/CC966BFC-5E4A-4718-AB693B51BA61C4AC.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220192500 +0000" stop="20261220195500 +0000">
-		<title>Four in a Bed</title>
-		<desc>On day three, Natasha and Laura host at Hatton Court Hotel in Gloucester. The classic country style is a big hit, but one guest has a restless night.</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-16/episode-58/09a07b25-48e1-4e87-a04b-d649513d0cad.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227175500 +0000" stop="20261227194000 +0000">
+		<title>The Flintstones</title>
+		<desc>(1994) John Goodman, Rick Moranis, Rosie O'Donnell, Halle Berry and Elizabeth Taylor (!) come together to save the inimitable 1960s series from extinction in this live-action family comedy.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220195500 +0000" stop="20261220203000 +0000">
-		<title>Four in a Bed</title>
-		<desc>The B&amp;Bers are in the heart of Birmingham for the week's final visit, to The Ladbrooke Hotel. Host Snehal aims for perfection, but some guests think their rooms are far from flawless.</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-16/episode-59/12f1b9ee-da6f-4d15-bb5a-eaa99a351647.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227194000 +0000" stop="20261227210000 +0000">
+		<title>The Great New Year Bake Off</title>
+		<desc>Another chance to see legendary bakers from seasons gone by celebrate New Year 2026 with fabulous festive baking and plenty of merry making.</desc>
+		<icon src="https://ic.c4assets.com/vps/the-great-british-bake-off-christmas-special-series-9-16/BBB6735A-0F54-4C6F-AEDBA02CAB040311.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220203000 +0000" stop="20261220210000 +0000">
-		<title>Four in a Bed</title>
-		<desc>It's payment day, and one guest in particular is on the warpath. After some brekkie bust-ups and plenty of tension, who will be crowned the best value B&amp;B of the week?</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-16/episode-60/dde7d5fb-73c2-4e10-8008-13db5ab859f1.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227210000 +0000" stop="20261227223000 +0000">
+		<title>Gogglebox Festive Special</title>
+		<desc>Britain's favourite armchair critics review Christmas TV, from Strictly to Gavin &amp; Stacey, First Dates, Hot Frosty, Bullseye, The Dog House, Is It Cake? and Fanny Cradock. (S24 Ep16)</desc>
+		<icon src="https://ic.c4assets.com/vps/gogglebox-series-24-christmas-special/D4E42D51-69E4-46B9-8645A312722B86F3.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220210000 +0000" stop="20261220220000 +0000">
-		<title>999: On the Front Line</title>
-		<desc>Paramedics treat a man who's slipped and may have broken his hip and a woman with kidney stones, and are sent to a possible cardiac arrest only to find the patient in a bin. (S11 Ep4)</desc>
-		<icon src="https://ic.c4assets.com/vps/999-on-the-front-line-s11-reversioned/6E11B4E4-BC7D-4101-8E3899C8B3B939DD.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227223000 +0000" stop="20261227230000 +0000">
+		<title>The IT Crowd</title>
+		<desc>Yesterday's Jam: In the very first episode, new recruit Jen is made head of the IT department, but her staff Moss and Roy soon discover that she knows nothing about computers. (S1 Ep1/6)</desc>
+		<icon src="https://ic.c4assets.com/vps/the-it-crowd/7244b534-cd4c-424f-bbeb-1c92a017324c.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220220000 +0000" stop="20261220230000 +0000">
-		<title>New: Paramedics</title>
-		<desc>Brand new series: A young dad could lose his arm after getting it caught in a conveyor belt. A car crash leaves a trail of chaos. And Matt leads a precarious mountain rescue. (S1 Ep10)</desc>
-		<icon src="https://ic.c4assets.com/vps/paramedics-yr-1/C3C58705-23CF-4599-B4F97018EFC4A37D.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227230000 +0000" stop="20261227233500 +0000">
+		<title>The IT Crowd</title>
+		<desc>50/50: Jen has an admirer, but his romantic gesture goes badly wrong when Jen's inability to tell the truth results in a public humiliation. Moss and Roy conduct an experiment. (S1 Ep3/6)</desc>
+		<icon src="https://ic.c4assets.com/vps/the-it-crowd/14b53598-16de-43dc-89e2-2cb55e2a6358.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261220230000 +0000" stop="20261221000500 +0000">
-		<title>24 Hours in A&amp;E</title>
-		<desc>Andy has fallen 12 feet from a tree and badly fractured both his ankles. He has no sensation in his feet. Shane, who's three, has fallen off his grandma's trampoline. (S11 Ep2/11)</desc>
-		<icon src="https://ic.c4assets.com/vps/24-hours-in-ae/cf024fbe-f4db-4682-b063-ec174cdb45c1.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261227233500 +0000" stop="20261228000500 +0000">
+		<title>The IT Crowd</title>
+		<desc>The Red Door: What's behind the mysterious red door in the IT department? What has happened to Moss's new mug? And why is Roy in danger of becoming known as a 'desk rabbit'? (S1 Ep4/6)</desc>
+		<icon src="https://ic.c4assets.com/vps/the-it-crowd/c7fb37f4-a7d5-4271-9a11-8cd2a4c30ac2.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261221000500 +0000" stop="20261221011000 +0000">
-		<title>24 Hours in A&amp;E</title>
-		<desc>Five-year-old Isa has been hit by a car, which witnesses had to lift off him. Tom, who's 26, has sliced his leg with a circular saw. Retired actor Donald has pain in his bladder. (S10 Ep21)</desc>
-		<icon src="https://ic.c4assets.com/vps/24-hours-in-ae/9971b80c-0933-4b55-91ae-9b6ce68ba337.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261228000500 +0000" stop="20261228004000 +0000">
+		<title>The IT Crowd</title>
+		<desc>The Haunting of Bill Crouse: Moss goes to extraordinary lengths to help Jen escape the unwanted attention of potential suitor Bill Crouse, while Roy has an admirer of his own. (S1 Ep5/6)</desc>
+		<icon src="https://ic.c4assets.com/vps/the-it-crowd/e3854c49-a420-46ee-8b95-5ad644b88d02.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261221011000 +0000" stop="20261221021500 +0000">
-		<title>999: On the Front Line</title>
-		<desc>Paramedics treat a man who's slipped and may have broken his hip and a woman with kidney stones, and are sent to a possible cardiac arrest only to find the patient in a bin. (S11 Ep4)</desc>
-		<icon src="https://ic.c4assets.com/vps/999-on-the-front-line-s11-reversioned/6E11B4E4-BC7D-4101-8E3899C8B3B939DD.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261228004000 +0000" stop="20261228011000 +0000">
+		<title>The IT Crowd</title>
+		<desc>Aunt Irma Visits: Jen explains that she is subject to very powerful mood swings around a certain time every month. But then Moss and Roy start to display similar symptoms... (S1 Ep6/6)</desc>
+		<icon src="https://ic.c4assets.com/vps/the-it-crowd/a3426634-b45b-4977-a3d1-660fa669c915.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261221021500 +0000" stop="20261221032000 +0000">
-		<title>24 Hours in A&amp;E</title>
-		<desc>Andy has fallen 12 feet from a tree and badly fractured both his ankles. He has no sensation in his feet. Shane, who's three, has fallen off his grandma's trampoline. (S11 Ep2/11)</desc>
-		<icon src="https://ic.c4assets.com/vps/24-hours-in-ae/cf024fbe-f4db-4682-b063-ec174cdb45c1.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261228011000 +0000" stop="20261228021500 +0000">
+		<title>Celebrity Gogglebox</title>
+		<desc>From The Chase to Fatal Attraction, what do Westlife, Kelly Osbourne, Laurence and Emilia Fox, Oti Mabuse, Rylan Clark-Neal, Nick Grimshaw and other celebs think of our top telly? (S1 Ep3)</desc>
+		<icon src="https://ic.c4assets.com/brands/celebrity-gogglebox/series-1/episode-3/2842bffb-e24b-4ad6-bf1d-08802598eff5.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261221032000 +0000" stop="20261221035000 +0000">
-		<title>The Perfect Pitch</title>
-		<desc>The tour of North Yorkshire continues. The campers visit the tranquil, eco-friendly campsite, The Hideaway at Baxby Manor, where they forage for their food and take to the skies. (S2 Ep2)</desc>
-		<icon src="https://ic.c4assets.com/brands/the-perfect-pitch/series-2/episode-2/daf1a481-90cc-488c-b525-1697a10688b5.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	<programme channel="E4" start="20261228021500 +0000" stop="20261228031000 +0000">
+		<title>Celebrity Gogglebox</title>
+		<desc>From First Dates to Serengeti, what do Jessie J, Jamal Edwards, Chris Eubank Sr, Chris Eubank Jr, Martin and Roman Kemp, Nick Grimshaw and other famous faces think of our top TV? (S1 Ep4)</desc>
+		<icon src="https://ic.c4assets.com/brands/celebrity-gogglebox/series-1/episode-4/0d969836-dea1-4e3e-96a4-b34fda7af3a5.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="M4" start="20261221035000 +0000" stop="20261221085500 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/More4_logo_2018.svg/200px-More4_logo_2018.svg.png" />
+	<programme channel="E4" start="20261228031000 +0000" stop="20261228040000 +0000">
+		<title>First Dates</title>
+		<desc>Student Leah's on her first ever date. Cheeky welder Daniel and student midwife Emily bond over their shared passion for romcoms. Pilot Antonia meets rugby player Pete. (S9 Ep9)</desc>
+		<icon src="https://ic.c4assets.com/brands/first-dates/series-8/episode-21/b7c44a0e-6f7c-4bff-9403-01e8bb07db99.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="E4" start="20261228040000 +0000" stop="20261228043000 +0000">
+		<title>The Fresh Prince of Bel-Air</title>
+		<desc>Sleepless in Bel-Air: Will and Carlton try to concentrate on their schoolwork, despite being surrounded by the noisy, late-night distractions of the Banks family. (S4 Ep14/26)</desc>
+		<icon src="https://ic.c4assets.com/vps/fresh-prince-of-bel-air-the-yr-4/DE8519DD-DACD-457C-87B9EF6FDBF27365.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="E4" start="20261228043000 +0000" stop="20261228060000 +0000">
+		<title>Hollyoaks Omnibus</title>
+		<desc>It's Christmas in Hollyoaks. Tony's in for a shock, Dee Dee's torn between her head and her heart, and Warren tries to make Sebastian's dreams come true. Meanwhile, tensions are brewing...</desc>
+		<icon src="https://ic.c4assets.com/vps/hollyoaks-xxxiv-omnibus-2026/2FCEFBA0-8C8B-4075-8714798DC0D9F1FD.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="M4" start="20261221085500 +0000" stop="20261221100000 +0000">
 		<title>Find It, Fix It, Flog It</title>
@@ -3179,50 +3039,125 @@
 		<desc>The campers pitch up at at the foot of Scotland's most famous mountain at Ben Nevis Holiday Park, where they take aim at a five-star rating with axe throwing and mountain biking. (S2 Ep8)</desc>
 		<icon src="https://ic.c4assets.com/brands/the-perfect-pitch/series-2/episode-8/39c91c38-0bba-4c91-b92d-f362374d369a.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="F4" start="20261220110000 +0000" stop="20261220124000 +0000">
-		<title>Paw Patrol: The Movie</title>
-		<desc>(2021) Family animation. The plucky pups head to the city to foil dastardly Mayor Humdinger's latest plot. But can Chase overcome his fear of the big smoke and be the hero everyone needs?</desc>
-		<icon src="https://ic.c4assets.com/vps/paw-patrol-the-movie-2021/DCEA0CAB-4F1A-444A-B8DB196B39014DC7.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="F4" start="20261220124000 +0000" stop="20261220143000 +0000">
-		<title>Home</title>
-		<desc>(2015) Colourful animation. The fate of the world rests with a 12-year-old from Barbados and an alien who's accidentally invited another entire enemy species to a party in his flat.</desc>
-		<icon src="https://ic.c4assets.com/vps/home-2015/1AE9B620-6900-49BA-97F6CC26FD67DCBA.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="F4" start="20261220143000 +0000" stop="20261220163500 +0000">
-		<title>Christmas with the Kranks</title>
-		<desc>(2004) Jamie Lee Curtis and Tim Allen fall out of love with Christmas when their daughter leaves home. But they live in the most Yule-loving suburb ever, and Dan Ackroyd won't let it lie.</desc>
-		<icon src="https://ic.c4assets.com/vps/christmas-with-the-kranks/EFEA0B2F-00BE-4269-98CE257C9084078C.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="F4" start="20261220163500 +0000" stop="20261220185000 +0000">
-		<title>Miracle on 34th Street</title>
-		<desc>(1994) Festive family drama starring Richard Attenborough as a department store Santa who insists that he's the real Santa Claus. But can he prove it in court?</desc>
-		<icon src="https://ic.c4assets.com/vps/miracle-on-34th-street/7162ce94-6dea-408f-8711-c02fc0fd89fd.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="F4" start="20261220185000 +0000" stop="20261220210000 +0000">
-		<title>Fisherman's Friends: One and All</title>
-		<desc>(2022) Sea-shanty-singing comedy sequel with James Purefoy. The band are on tour but it's not all plain sailing. The label want Jim to replace his dead dad and Leadville just ain't woke.</desc>
-		<icon src="https://ic.c4assets.com/vps/fisherman's-friends-one-and-all-2022/EC8E133B-DC9F-416C-8736D156F61BF499.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="F4" start="20261220210000 +0000" stop="20261220232000 +0000">
-		<title>The Bourne Identity</title>
-		<desc>(2002) Action spy thriller with Matt Damon. A man with amnesia, a back full of bullet wounds and a mysterious safety deposit box number embarks on a frenetic quest for answers.</desc>
-		<icon src="https://ic.c4assets.com/vps/bourne-identity-the/D41261A3-987C-499F-B90CD0B6DD081818.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="F4" start="20261220232000 +0000" stop="20261221012500 +0000">
-		<title>M3GAN</title>
-		<desc>(2022) Creepy-doll horror with Allison Williams. A robotics engineer simultaneously invents an AI dolly and takes on the care of her orphaned niece. But can a cyborg really raise a kid?</desc>
-		<icon src="https://ic.c4assets.com/vps/m3gan-2022/F0CDB100-AFF7-40E1-B148E76F8195BDD0.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="F4" start="20261221012500 +0000" stop="20261221033500 +0000">
-		<title>Hear My Song</title>
-		<desc>(1991) Unashamedly romantic comedy starring Ned Beatty as Josef Locke, a 1950s singer with a voice that makes women weep... in a good way. Co-starring Adrian Dunbar.</desc>
-		<icon src="https://ic.c4assets.com/vps/hear-my-song/6CC5E602-95D0-43E3-830203C42989645A.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="F4" start="20261221033500 +0000" stop="20261221080000 +0000">
+	<programme channel="M4" start="20261227035000 +0000" stop="20261227085500 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
-		<icon src="https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Film4_logo_2018.svg/150px-Film4_logo_2018.svg.png" />
+		<icon src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/More4_logo_2018.svg/200px-More4_logo_2018.svg.png" />
+	</programme>
+	<programme channel="M4" start="20261227085500 +0000" stop="20261227100000 +0000">
+		<title>George Clarke's Amazing Spaces</title>
+		<desc>George Clarke looks back on some creative builds from around the world, including a stunning glass house overlooking Lake Lugano in Italy and a Texan house made of beer cans.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227100000 +0000" stop="20261227110000 +0000">
+		<title>A Place in the Sun</title>
+		<desc>Newly-weds Sue and Tony are starting married life with a difference... in sun-drenched Spain. Can Ben Hillman find them the perfect new home in Almería for their budget of £180k?</desc>
+		<icon src="https://ic.c4assets.com/vps/a-place-in-the-sun-2022/985B092E-A752-484A-B4969D96BC15D9F9.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227110000 +0000" stop="20261227120000 +0000">
+		<title>A Place in the Sun</title>
+		<desc>Phil and Justine love the Costa del Sol, and now that they've retired, they're looking for the perfect place to enjoy the Spanish sunshine. Will Mijas deliver their dream for £200k?</desc>
+		<icon src="https://ic.c4assets.com/vps/a-place-in-the-sun-2022---mijas-costa/3FFBCCC7-7493-4746-86FAEEF2CD16090D.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227120000 +0000" stop="20261227140000 +0000">
+		<title>The Call of the Wild</title>
+		<desc>(2020) Touching adventure with Harrison Ford, based on Jack London's classic novel. A big, friendly hound finds himself unwittingly travelling across late 19th-century North America.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227140000 +0000" stop="20261227150000 +0000">
+		<title>A Place in the Sun</title>
+		<desc>Laura Hamilton helps Helyn and Kamil find their perfect holiday home in Granada's lovely Lecrín Valley, where they can relax and unwind. Can their £200k budget buy their dream bolthole?</desc>
+		<icon src="https://ic.c4assets.com/brands/a-place-in-the-sun/series-17/episode-104/e619d0d8-bf1f-4d33-b32d-45c62c97248d.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227150000 +0000" stop="20261227155000 +0000">
+		<title>A Place in the Sun</title>
+		<desc>Maria and Andy love Cyprus. They met on the island 20 years ago, got married there, and are now planning to move there. Jean Johansson shows them what their £140k can buy in Famagusta.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227155000 +0000" stop="20261227162000 +0000">
+		<title>Come Dine with Me</title>
+		<desc>Inverness. National Heritage worker Gillian hosts a 'Touch of Tartan' night, with a traditional Scottish menu, top-quality local produce and bagpipes galore. (Ep1/5)</desc>
+		<icon src="https://ic.c4assets.com/vps/come-dine-with-me/68657746-6310-4af6-8e49-40d6a8509ced.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227162000 +0000" stop="20261227165000 +0000">
+		<title>Come Dine with Me</title>
+		<desc>Inverness. Melissa gives herself a sneaky advantage by taking cooking lessons from a local chef, who also makes her gravy and dessert. But she still manages to cremate the crumble. (Ep2/5)</desc>
+		<icon src="https://ic.c4assets.com/vps/come-dine-with-me/68657746-6310-4af6-8e49-40d6a8509ced.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227165000 +0000" stop="20261227172000 +0000">
+		<title>Come Dine with Me</title>
+		<desc>Inverness. Teetotal David hosts a nautical night with a menu of basic but wholesome food, including 'shove it in soup'. But will his non-alcoholic drinks sink or swim with his crew? (Ep3/5)</desc>
+		<icon src="https://ic.c4assets.com/vps/come-dine-with-me/68657746-6310-4af6-8e49-40d6a8509ced.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227172000 +0000" stop="20261227175500 +0000">
+		<title>Come Dine with Me</title>
+		<desc>Inverness. Rock 'n' roll hairdresser Zarina claims to be an amazing cook. Could this tattooed party animal be the dark horse of the competition? (Ep4/5)</desc>
+		<icon src="https://ic.c4assets.com/vps/come-dine-with-me/68657746-6310-4af6-8e49-40d6a8509ced.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227175500 +0000" stop="20261227182500 +0000">
+		<title>Come Dine with Me</title>
+		<desc>Inverness. Former professional footballer Jamie Tulloch serves up an ambitious menu of fresh local produce and entertainment from a Scottish dance troupe. (Ep5/5)</desc>
+		<icon src="https://ic.c4assets.com/vps/come-dine-with-me/68657746-6310-4af6-8e49-40d6a8509ced.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227182500 +0000" stop="20261227185500 +0000">
+		<title>Four in a Bed</title>
+		<desc>The competition begins at Cedarwood Holidays in Cornwall, where Kirstie and Joe's pristine glamping pods and a chance to feed seals go down a treat. Will things stay flawless at breakfast?</desc>
+		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-18/episode-11/efb81c54-8826-4259-86d0-a3efcb535cb4.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227185500 +0000" stop="20261227192500 +0000">
+		<title>Four in a Bed</title>
+		<desc>The B&amp;Bers are still in Cornwall for the week's second visit, at The Llawnroc Hotel, where former Redcoats Craig and Rachel are banking on being able to keep their guests entertained.</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-16---the-llawnroc-hotel/FCFE7F1D-43D7-447F-A77A740C3337E4D9.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227192500 +0000" stop="20261227195500 +0000">
+		<title>Four in a Bed</title>
+		<desc>It's a hat-trick! The B&amp;Bers spend a third consecutive visit in Cornwall, at ex-military man Jo's The Olde Malthouse, where he's hoping to wow his guests with his B&amp;B's heritage charm.</desc>
+		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-18/episode-13/92e942ec-2396-4dcd-96e4-7299db234ed5.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227195500 +0000" stop="20261227203000 +0000">
+		<title>Four in a Bed</title>
+		<desc>The B&amp;Bers head to Dorset for the week's final visit, at The Britannia Inn, run by Hannah and Lee. The controversial pricing at breakfast leaves one guest with a sour taste.</desc>
+		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-18/episode-14/06adebcf-dbe1-4e27-93f2-5820d3e5afdd.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227203000 +0000" stop="20261227210000 +0000">
+		<title>Four in a Bed</title>
+		<desc>It's payment day, and time to find out who's won. It's been a week of vitriol, with lots of B&amp;Bers choosing not to return to the others' establishments. Will it all kick off? Probably.</desc>
+		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-18/episode-15/4aaf9941-9230-4483-bc3d-6039f06104f2.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227210000 +0000" stop="20261227220500 +0000">
+		<title>24 Hours in Police Custody</title>
+		<desc>The Honeytrap Murder: A man is found stabbed to death and naked in a block of flats in Luton. Did he step into a honey trap, lured by sex but set up to be violently robbed? (Ep1/2)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227220500 +0000" stop="20261227230500 +0000">
+		<title>24 Hours in Police Custody</title>
+		<desc>The Honeytrap Murder: Two women are charged with murder after a man is found robbed, naked and stabbed to death. Can police track down the men behind this violent honey trap plot? (Ep2/2)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261227230500 +0000" stop="20261228001000 +0000">
+		<title>24 Hours in A&amp;E</title>
+		<desc>On his way to his first day at secondary school, 11-year-old Jack has been hit by a motorbike. He managed to push his friend out of the way but has sustained a fractured skull. (S11 Ep9/11)</desc>
+		<icon src="https://ic.c4assets.com/brands/24-hours-in-ae/series-10/episode-31/e8af5a1e-40d7-4954-974b-624523acfafb.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261228001000 +0000" stop="20261228011500 +0000">
+		<title>24 Hours in A&amp;E</title>
+		<desc>Stephan, 39, has sudden arrhythmic death syndrome, 19-year-old Emmanuel Junior has an acute attack of sickle cell disease, and 40-year-old Fernanda has abdominal pain. (S11 Ep5/11)</desc>
+		<icon src="https://ic.c4assets.com/brands/24-hours-in-ae/series-10/episode-32/024e7e0b-57e7-4d50-ad75-49f4389d60ed.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261228011500 +0000" stop="20261228022000 +0000">
+		<title>24 Hours in Police Custody</title>
+		<desc>The Honeytrap Murder: A man is found stabbed to death and naked in a block of flats in Luton. Did he step into a honey trap, lured by sex but set up to be violently robbed? (Ep1/2)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261228022000 +0000" stop="20261228032500 +0000">
+		<title>24 Hours in Police Custody</title>
+		<desc>The Honeytrap Murder: Two women are charged with murder after a man is found robbed, naked and stabbed to death. Can police track down the men behind this violent honey trap plot? (Ep2/2)</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="M4" start="20261228032500 +0000" stop="20261228035500 +0000">
+		<title>The Perfect Pitch</title>
+		<desc>At Dalraddy Holiday Park on a traditional Scottish estate at Aviemore, the campers take a train ride, enjoy some quirky Highland games and battle it out on the paintball field. (S2 Ep9)</desc>
+		<icon src="https://ic.c4assets.com/brands/the-perfect-pitch/series-2/episode-9/0b542f05-155b-4570-a9b1-480d53157c32.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="F4" start="20261221080000 +0000" stop="20261221083000 +0000">
 		<title>LumoTV: Tree Fairy</title>
@@ -3484,125 +3419,45 @@
 		<desc>(2024) Mia Goth stars in the conclusion to Ti West's X horror trilogy. Can Maxine Minx make the leap from porn star to bona fide actor in neon-drenched, Night Stalker-terrorised 1980s LA?</desc>
 		<icon src="https://ic.c4assets.com/vps/maxxxine-2024/28D87DC3-E792-4C5D-994089EC007CA8B3.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="4S" start="20261220090000 +0000" stop="20261220093000 +0000">
-		<title>Four in a Bed</title>
-		<desc>The first visit is to Harrogate, where management team Chris and Katie help to run the 64-bedroom White Hart Hotel. The extra charge for posh coffee at breakfast causes a stir.</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-12/episode-11/083c0e4c-62fe-4e9e-a21a-57fc0e384402.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220093000 +0000" stop="20261220100000 +0000">
-		<title>Four in a Bed</title>
-		<desc>The second visit is to Raouf and his friend Chrissie at the New Promenade Hotel in Blackpool. There's a teetering toilet seat, and Clarkey and Katie are turned off by muck on the taps.</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-12/episode-12/e53963dc-fc70-498d-9193-acc6717b82bf.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220100000 +0000" stop="20261220103000 +0000">
-		<title>Four in a Bed</title>
-		<desc>Vicky welcomes her rivals to her aptly named terrace house, The Terrace, in Oxford. Two pairs of guests make some grim discoveries, including hairs and a pre-sucked sweet.</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-12/episode-13/9e3fa7af-1453-41d2-ad96-2fe43ed3841d.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220103000 +0000" stop="20261220110000 +0000">
-		<title>Four in a Bed</title>
-		<desc>The final visit is to Robin and Liza's Georgian mansion, Tall John's House, in the Brecon Beacons. The guests gush over their new friendships, but Vicky doesn't seem to share the sentiment.</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-12/episode-14/a5f487cf-69dc-4542-bdd9-dded0b972a19.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220110000 +0000" stop="20261220113000 +0000">
-		<title>Four in a Bed</title>
-		<desc>It's the final day of the competition and the B&amp;Bers meet for the last time to settle some scores. There's anger as well as tears of joy when the winner is revealed.</desc>
-		<icon src="https://ic.c4assets.com/brands/four-in-a-bed/series-12/episode-15/3d8555f2-779d-4b82-9246-1b38f94f7844.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220113000 +0000" stop="20261220120000 +0000">
-		<title>Four in a Bed</title>
-		<desc>Spooky, spectral tales and chaotic drag bingo and karaoke await the guests at Emma Louise and Liv's 527-year-old pub in Kent.</desc>
-		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-19/0CF48C96-8169-453A-9CC794E1513F03F8.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220120000 +0000" stop="20261220123000 +0000">
-		<title>Four in a Bed</title>
-		<desc>The B&amp;Bers hail Ami and Mark's huts at their plush glampsite in Kent. But alarm bells are ringing for one pair in their bell tent.</desc>
-		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-19/7DB236ED-6484-4980-9864BAAD5D65796F.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220123000 +0000" stop="20261220130000 +0000">
-		<title>Four in a Bed</title>
-		<desc>Saban hosts at his 700-year-old house in Maidstone, where the magnificent historic vibes aren't enough to stop evening drinks turning terrifically tense...</desc>
-		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-19/B32C65E1-4369-4A8B-B2C2743E84692DBC.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220130000 +0000" stop="20261220133000 +0000">
-		<title>Four in a Bed</title>
-		<desc>Mark and Anne host at their Margate townhouse, where the atmosphere turns icy over ice cream at the beach thanks to one guest who just can't forget about his own feedback.</desc>
-		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-19/913FDB46-A396-4B77-9D42FB1BEF7DBDBD.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220133000 +0000" stop="20261220140000 +0000">
-		<title>Four in a Bed</title>
-		<desc>After a feisty week in Kent - when some B&amp;Bers couldn't even wait until payment day to get their gripes off their chest - it's now actually payment day.</desc>
-		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-19/A142F69D-8A2F-4691-B4E32016765C895B.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220140000 +0000" stop="20261220150000 +0000">
-		<title>The Dog House at Christmas</title>
-		<desc>There are festive doggy dinners, jumpers and presents at Woodgreen for the holidays. But will Ziggy the fox terrier and Winston the Staffie cross find new homes in time for Christmas?</desc>
-		<icon src="https://ic.c4assets.com/brands/the-dog-house/series-3/episode-10/dd53b85b-6429-45fb-bc6f-954837ff4684.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220150000 +0000" stop="20261220160000 +0000">
-		<title>Kirstie and Phil's Love It or...</title>
-		<desc>...List It: Nikki and Bash's Birmingham three-bed is bursting at the seams. Can Kirstie sort out the dysfunctional layout, or will Phil's finds tick everything off the wish list? (S8 Ep2)</desc>
-		<icon src="https://ic.c4assets.com/brands/kirstie-and-phils-love-it-or-list-it/series-6/episode-5/f0d1f8e4-8a4c-4731-8d3f-d28ab2577911.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220160000 +0000" stop="20261220170000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Jan and Bill want a town house close to a golf course on Spain's southern Costa Blanca. Ben Hillman tees up five fantastic properties for their £75,000. Are any of them up to par?</desc>
-		<icon src="https://ic.c4assets.com/brands/a-place-in-the-sun/series-16/episode-33/daa00d2a-cdcf-44a8-8c3b-eb1a08f8501f.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220170000 +0000" stop="20261220180000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Skevy and David search the western coast of Cyprus for the perfect holiday home for their £400k. After a slow start with nothing quite hitting the mark, will their Cypriot dream come true?</desc>
-		<icon src="https://ic.c4assets.com/vps/a-place-in-the-sun-2023---inland-western-cyprus/E4E70FE7-270E-4E3C-952F1A37079FA5E3.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220180000 +0000" stop="20261220190000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Michelle and Mark look for their dream holiday home for £85k near Ciudad Quesada on the Costa Blanca, from suntrap solariums to light and bright box-ticking beauties.</desc>
-		<icon src="https://ic.c4assets.com/vps/a-place-in-the-sun-2023---ciudad-quesada/8033A1A2-B08F-41C7-9B9E21B4F0E2766B.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220190000 +0000" stop="20261220200000 +0000">
-		<title>A Place in the Sun</title>
-		<desc>Vanessa and Peter see what Almería Province can offer for their £180k. Will a wow-factor farmhouse or vivacious villa vibes steal their hearts?</desc>
-		<icon src="https://ic.c4assets.com/vps/a-place-in-the-sun-2023---albox/E0D13EB7-A174-4EC8-81372F379C2E911B.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220200000 +0000" stop="20261220210000 +0000">
-		<title>The Dog House at Christmas</title>
-		<desc>There are festive doggy dinners, jumpers and presents at Woodgreen for the holidays. But will Ziggy the fox terrier and Winston the Staffie cross find new homes in time for Christmas?</desc>
-		<icon src="https://ic.c4assets.com/brands/the-dog-house/series-3/episode-10/dd53b85b-6429-45fb-bc6f-954837ff4684.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220210000 +0000" stop="20261220222000 +0000">
-		<title>The Great Christmas Bake Off</title>
-		<desc>Ding dong merrily on pie! Deck the ovens and take a peep into the tent, as stars from Peep Show create biscuit decorations, a Boxing Day classic and their favourite moments in cake form.</desc>
-		<icon src="https://ic.c4assets.com/vps/the-great-british-bake-off-christmas-special-series-9-16/C272CD62-CF9C-494E-B808B3D282FE3B4B.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220222000 +0000" stop="20261220232000 +0000">
-		<title>Celebrity Gogglebox</title>
-		<desc>The best moments of Series 8 as favourite famous faces tune in for Rivals, I Kissed a Girl, The Piano, Obsession, First Dates, Office Romance, Swipe Right for Sperm and lots more.</desc>
-		<icon src="https://ic.c4assets.com/vps/celebrity-gogglebox-series-8-best-of/F958676F-9FE0-4807-840B9AC39AF45EBA.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261220232000 +0000" stop="20261221005000 +0000">
-		<title>Gogglebox Festive Special</title>
-		<desc>Britain's favourite armchair critics review Christmas TV, from Strictly to Gavin &amp; Stacey, First Dates, Hot Frosty, Bullseye, The Dog House, Is It Cake? and Fanny Cradock. (S24 Ep16)</desc>
-		<icon src="https://ic.c4assets.com/vps/gogglebox-series-24-christmas-special/D4E42D51-69E4-46B9-8645A312722B86F3.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261221005000 +0000" stop="20261221025500 +0000">
-		<title>I'm Your Man</title>
-		<desc>(2021) Poignant sci-fi romantic comedy with Maren Eggert and Dan Stevens. In near-future Berlin, a lonely archaeologist helps to trial a new line in robot companions. In German/subs.</desc>
-		<icon src="https://ic.c4assets.com/vps/im-your-man/2d86964f-858a-4272-b58b-bde3740a76af.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261221025500 +0000" stop="20261221040000 +0000">
-		<title>8 Out of 10 Cats Does Countdown</title>
-		<desc>Jimmy Carr hosts with Susie Dent and Rachel Riley, as Jon Richardson and Harriet Kemsley take on Rob Beckett and Richard Ayoade. Plus: Nick Mohammed and Joe Wilkinson. (S30 Ep1)</desc>
-		<icon src="https://ic.c4assets.com/vps/8-out-of-10-cats-does-countdown-series-17/B3396964-1ED2-4B7E-919D7C977CE245FD.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261221040000 +0000" stop="20261221050000 +0000">
-		<title>The Dog House at Christmas</title>
-		<desc>There are festive doggy dinners, jumpers and presents at Woodgreen for the holidays. But will Ziggy the fox terrier and Winston the Staffie cross find new homes in time for Christmas?</desc>
-		<icon src="https://ic.c4assets.com/brands/the-dog-house/series-3/episode-10/dd53b85b-6429-45fb-bc6f-954837ff4684.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4S" start="20261221050000 +0000" stop="20261221090000 +0000">
+	<programme channel="F4" start="20261227033000 +0000" stop="20261227110000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
-		<icon src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5e/4seven_logo_2018.svg/130px-4seven_logo_2018.svg.png" />
+		<icon src="https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Film4_logo_2018.svg/150px-Film4_logo_2018.svg.png" />
+	</programme>
+	<programme channel="F4" start="20261227110000 +0000" stop="20261227131500 +0000">
+		<title>Miracle on 34th Street</title>
+		<desc>(1994) Festive family drama starring Richard Attenborough as a department store Santa who insists that he's the real Santa Claus. But can he prove it in court?</desc>
+		<icon src="https://ic.c4assets.com/vps/miracle-on-34th-street/7162ce94-6dea-408f-8711-c02fc0fd89fd.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261227131500 +0000" stop="20261227152500 +0000">
+		<title>Turner &amp; Hooch</title>
+		<desc>(1989) Comedy-thriller starring Tom Hanks. A cop investigates a murder to which there's just one witness: Hooch, a slobbering, beer-drinking French mastiff, who now needs 24/7 protection.</desc>
+		<icon src="https://ic.c4assets.com/vps/turner-and-hooch/227202fc-aa42-48fc-97ae-a23eebade6de.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261227152500 +0000" stop="20261227181500 +0000">
+		<title>Tora! Tora! Tora!</title>
+		<desc>(1970) Oscar-winning drama portraying the bombing of Pearl Harbor, from both American and Japanese perspectives. With Joseph Cotten and So Yamamura.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261227181500 +0000" stop="20261227210000 +0000">
+		<title>Midway</title>
+		<desc>(2019) Roland Emmerich's sprawling, action-packed war drama about the Battle of Midway, a major turning point in World War II. Starring Ed Skrein, Luke Evans and Woody Harrelson.</desc>
+		<icon src="https://ic.c4assets.com/vps/midway/0ccd0d50-3420-4012-8e47-7487cc6b5fcb.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261227210000 +0000" stop="20261227234000 +0000">
+		<title>Erin Brockovich</title>
+		<desc>(2000) Fact-based legal drama. Julia Roberts won an Oscar, Golden Globe and BAFTA for her portrayal of a single mum making a huge impact at a legal firm despite having no formal training.</desc>
+		<icon src="https://ic.c4assets.com/vps/erin-brockovich-2000/21290998-6A9C-4797-8D1B47BAF2A95459.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261227234000 +0000" stop="20261228014000 +0000">
+		<title>Big Trouble in Little China</title>
+		<desc>(1986) John Carpenter's tongue-in-cheek martial-arts romp starring Kurt Russell and Kim Cattrall. Can a truck driver rescue his girlfriend from a sorcerer before she loses her eyes?</desc>
+		<icon src="https://ic.c4assets.com/vps/big-trouble-in-little-china/F4AD7C72-DA15-4622-AE0DF22274BD97EF.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261228014000 +0000" stop="20261228040000 +0000">
+		<title>The Killing of a Sacred Deer</title>
+		<desc>(2017) Thriller with Colin Farrell. A surgeon finds his family afflicted with a supernatural curse.</desc>
+		<icon src="https://ic.c4assets.com/vps/the-killing-of-the-sacred-deer/2AD61557-5999-4F7E-99522BD7D8A69915.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="4S" start="20261221090000 +0000" stop="20261221091500 +0000">
 		<title>Find It, Fix It, Flog It</title>
@@ -4239,115 +4094,105 @@
 		<desc>Classic animation based on Raymond Briggs's book. What does Father Christmas do with himself for the other 364 days of the year? Here's a chance to find out. Voiced by Mel Smith.</desc>
 		<icon src="https://ic.c4assets.com/vps/father-christmas/b933aac6-73ee-4f1b-aa0e-eb01e0db93f2.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="4M" start="20261220070500 +0000" stop="20261220080000 +0000">
-		<title>Don't Tell the Bride</title>
-		<desc>The One with the Groom's Dance Routine: Can Ritesh give fiancée Sheena the Hindu wedding of her dreams? And will a dance routine he's planned leave Sheena feeling loved up on the big day?</desc>
-		<icon src="https://ic.c4assets.com/brands/dont-tell-the-bride/series-3/episode-5/893316ad-1169-4c41-bda4-a93ede5ff502.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220080000 +0000" stop="20261220090000 +0000">
-		<title>Don't Tell the Bride</title>
-		<desc>The One in a Tipi: Jonny is tasked with planning his wedding to super-organised Ayca. He's delighted with his find of a giant tipi as a venue. He's just got to put the big tent up, first...</desc>
-		<icon src="https://ic.c4assets.com/brands/dont-tell-the-bride/series-3/episode-6/0bd7ef21-94d6-43de-9185-6e56508012c3.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220090000 +0000" stop="20261220100000 +0000">
-		<title>Don't Tell the Bride</title>
-		<desc>The One with the Picky Bridesmaids: Lauren has her heart set on a wedding in a Catholic church, and fiancé Luke is just desperate for a shopping trip with her bridesmaids to end.</desc>
-		<icon src="https://ic.c4assets.com/brands/dont-tell-the-bride/series-3/episode-7/486f8eb6-059d-48f9-aec2-97711ae8887c.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220100000 +0000" stop="20261220110000 +0000">
-		<title>Don't Tell the Bride</title>
-		<desc>The One with the Groom's Super Nan: Laura and Sean are finally tying the knot. Well, they are if Sean actually organises anything. Only one woman can get this wedding back on track...</desc>
-		<icon src="https://ic.c4assets.com/brands/dont-tell-the-bride/series-3/episode-9/ea20e08e-6106-460e-a3ce-4f2924a01133.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220110000 +0000" stop="20261220120000 +0000">
-		<title>Couples Come Dine with Me</title>
-		<desc>In Coventry, joker Neal and Hazel plan a 'restaurant-quality' menu. A shock discovery on Jess and Ed's night has the group in hysterics. And Emma and Huseyin serve up Turkish delights.</desc>
-		<icon src="https://ic.c4assets.com/vps/couples-come-dine-with-me/409f39a4-d527-4a2a-bb5f-cd38d1b2d2b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220120000 +0000" stop="20261220130000 +0000">
-		<title>Couples Come Dine with Me</title>
-		<desc>In Berkshire, Julian and Lesley showcase Julian's home-cured pastrami, Tash and Rob's 'healthy' food fails on presentation, and Chris and Amanda's love theme brings laughs - and some tears.</desc>
-		<icon src="https://ic.c4assets.com/vps/couples-come-dine-with-me/409f39a4-d527-4a2a-bb5f-cd38d1b2d2b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220130000 +0000" stop="20261220140000 +0000">
-		<title>Couples Come Dine with Me</title>
-		<desc>In Reading, classy Liz and David recreate their first ever dinner party. Models Franky and Charli discover a secret admirer. And can jokers Jo and Steve take their own night seriously?</desc>
-		<icon src="https://ic.c4assets.com/vps/couples-come-dine-with-me/409f39a4-d527-4a2a-bb5f-cd38d1b2d2b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220140000 +0000" stop="20261220150000 +0000">
-		<title>Couples Come Dine with Me</title>
-		<desc>In Oxfordshire, amateur MC James and Heather offer up French food and a basement rave. Marjie and Matt push the boat out with a Titanic theme. And Tutty and Sonja serve countryside cuisine.</desc>
-		<icon src="https://ic.c4assets.com/vps/couples-come-dine-with-me/409f39a4-d527-4a2a-bb5f-cd38d1b2d2b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220150000 +0000" stop="20261220160000 +0000">
-		<title>Undercover Boss USA</title>
-		<desc>Linda L. Chadwick, CEO of Rita's Italian Ice &amp; Frozen Custard, goes undercover to find out how her new initiatives are working and to help franchisees become more profitable. (S11 Ep8/9)</desc>
-		<icon src="https://ic.c4assets.com/brands/undercover-boss-usa/series-11/episode-8/016be9c4-f0e3-4539-9fce-767e25af2e42.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220160000 +0000" stop="20261220170000 +0000">
-		<title>Ramsay's 24 Hours to Hell and Back</title>
-		<desc>La Serenata: Gordon's in Los Angeles to save a family-owned Mexican restaurant. He gives the dining room an inviting turquoise interior and plans a smaller, more dynamic menu. (S1 Ep5)</desc>
-		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-1/episode-5/a0843c4a-4266-4571-9e5b-f3e22bc5487e.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220170000 +0000" stop="20261220180000 +0000">
-		<title>Ramsay's 24 Hours to Hell and Back</title>
-		<desc>Fetch Bistro: Gordon aims to save a dog-friendly bistro in Kansas, by renovating the interior, revamping the menu and installing a photo booth for patrons and their pooches. (S1 Ep6)</desc>
-		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-1/episode-6/4158ea3f-9a9b-4e3d-bce3-1f387f4ceffa.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220180000 +0000" stop="20261220190000 +0000">
-		<title>Ramsay's 24 Hours to Hell and Back</title>
-		<desc>Patrick Molloy's: At Hermosa Beach in California, Gordon attempts to save a family-owned Irish pub, by refurbishing the dining room and creating a simplified but delicious menu. (S1 Ep7)</desc>
-		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-1/episode-7/199e478e-d9e6-4e1f-bafb-93791684ce4b.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220190000 +0000" stop="20261220200000 +0000">
-		<title>Ramsay's 24 Hours to Hell and Back</title>
-		<desc>Sandra Dee's: In California, Gordon helps out barbecue and seafood restaurant Sandra Dee's, by updating the 20-year-old dining room's decor and overhauling the kitchen and menu. (S1 Ep8)</desc>
-		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-1/episode-8/8204819a-66f7-4f5f-9e13-9f44f4db32d1.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220200000 +0000" stop="20261220210000 +0000">
-		<title>Ramsay's 24 Hours to Hell and Back</title>
-		<desc>Trolley Stop Café: Gordon Ramsay hunts the US for restaurants in dire need of a 24-hour refurb. At the Trolley Stop Café in New Orleans, Gordon overhauls the interior and the menu. (S2 Ep1)</desc>
-		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-2/episode-1/3eee2f51-f6ed-4f98-8dbb-2eeabf70c3a8.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220210000 +0000" stop="20261220221000 +0000">
-		<title>Father Ted Christmas Special</title>
-		<desc>Father Ted and Father Dougal get lost in the lingerie section of a huge department store. Only Ted's quick thinking can avert a potential embarrassment for the Church.</desc>
-		<icon src="https://ic.c4assets.com/brands/father-ted/series-1996/1501cc06-d75c-45b2-8336-76e29dd5dbb5.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220221000 +0000" stop="20261220231500 +0000">
-		<title>Sarah Millican: Bobby Dazzler</title>
-		<desc>Sarah Millican's stand-up special is a comedy education in: how best to eat a kiwi fruit; trying to lose weight but only losing the tip of your finger; and surprisingly funny smear tests.</desc>
-		<icon src="https://ic.c4assets.com/vps/sarah-millican-bobby-dazzler/cb215d30-5644-4955-aee5-bc32ce5abab7.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261220231500 +0000" stop="20261221001500 +0000">
-		<title>8 Out of 10 Cats Christmas Special</title>
-		<desc>Jimmy Carr hosts a festive edition of the comedy panel show. Rob Beckett, Tom Allen and Liam Charles take on Katherine Ryan, Scarlett Moffatt and Maisie Adam.</desc>
-		<icon src="https://ic.c4assets.com/brands/8-out-of-10-cats/series-22/episode-12/03f043e3-fba3-4477-99f7-1ac67a0c1f90.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261221001500 +0000" stop="20261221011500 +0000">
-		<title>8 Out of 10 Cats Christmas Special</title>
-		<desc>Jimmy Carr hosts a Christmas special with team captains Jon Richardson and Sean Lock. Guests include Holly Willoughby, Henning Wehn, Alan Davies, Roisin Conaty, Nick Helm and Joe Wilkinson.</desc>
-		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261221011500 +0000" stop="20261221021000 +0000">
-		<title>Ramsay's 24 Hours to Hell and Back</title>
-		<desc>Shanty on 19th: Gordon transforms Shanty on 19th, an iconic restaurant in the West End theatre district of Allentown in Pennsylvania, into a bright and airy contemporary bistro. (S2 Ep2)</desc>
-		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-2/episode-2/428169cc-b106-4fb5-bfee-53d2f18ce99d.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261221021000 +0000" stop="20261221023000 +0000">
-		<title>Rick and Morty [adult swim]</title>
-		<desc>Cryo Mort a Rickver: A cryoshop is ripe for the picking in this episode. (S8 Ep5/10)</desc>
-		<icon src="https://ic.c4assets.com/vps/rick-and-morty-yr-8/D91D2ECA-0843-43CA-9C4023062B8458B6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261221023000 +0000" stop="20261221030000 +0000">
-		<title>Rick and Morty [adult swim]</title>
-		<desc>The CuRicksous Case of Bethjamin Button: Beth and Space Beth get nostalgic. (S8 Ep6/10)</desc>
-		<icon src="https://ic.c4assets.com/vps/rick-and-morty-yr-8---the-curicksous-case-of-bethmajin-button/938FB4C1-7731-4240-A21F0F83A3C16E32.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
-	</programme>
-	<programme channel="4M" start="20261221030000 +0000" stop="20261221070500 +0000">
+	<programme channel="4S" start="20261227050000 +0000" stop="20261227090000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
-		<icon src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/E4_Extra_logo_2022.svg/220px-E4_Extra_logo_2022.svg.png" />
+		<icon src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5e/4seven_logo_2018.svg/130px-4seven_logo_2018.svg.png" />
+	</programme>
+	<programme channel="4S" start="20261227090000 +0000" stop="20261227093500 +0000">
+		<title>Four in a Bed</title>
+		<desc>Stu and Ali hope to impress their guests at The Dog Inn in Longridge, Lancashire, with a trip to a farm to see some baby lambs. But there's an unwelcome discovery at breakfast.</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---the-dog-inn/7DA85245-A462-4E26-B8DBF00CAF20079E.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227093500 +0000" stop="20261227100000 +0000">
+		<title>Four in a Bed</title>
+		<desc>In the Lake District, Julie and Sarah plan to give the B&amp;Bers a touch of luxury at Ullswater View. The view from breakfast is beautiful - until a sausage causes a problem.</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---the-ullswater-view/AD997134-E115-4AC1-A9EE8B8FD7ED00C9.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227100000 +0000" stop="20261227103500 +0000">
+		<title>Four in a Bed</title>
+		<desc>Sue and Judith host at String of Horses in Cumbria, where the early signs indicate it could be a flawless visit. So why are the hosts scratching their heads at feedback time?</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---string-of-horses/861B965F-D127-4CF8-9A5CEF1445C6C8C7.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227103500 +0000" stop="20261227110000 +0000">
+		<title>Four in a Bed</title>
+		<desc>The final visit is to Gavin and Rosie's East Lothian glampsite, Cove Farm. But not everyone is convinced of the merits of glamping. Although surely they must like the wood-fired hot tub?</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---cove-farm/7C041D72-609C-41BD-8CA31742FE7B9728.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227110000 +0000" stop="20261227113500 +0000">
+		<title>Four in a Bed</title>
+		<desc>The B&amp;Bers try to get their heads around all manner of things on payment day, from facilities faults to shoddy sleep scores. Who will reign supreme?</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---payment-day/4AAAAB9D-C60B-4F79-A984A730720D3B58.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227113500 +0000" stop="20261227120000 +0000">
+		<title>Four in a Bed</title>
+		<desc>The competition kicks off at The Art Bank in Kirkcudbrightshire, where Mandy and Suzanne hope a dash of artistic flair will win them the week.</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---the-art-bank/1C25B891-8213-4A10-AFD0D06ABA3AE179.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227120000 +0000" stop="20261227123500 +0000">
+		<title>Four in a Bed</title>
+		<desc>Amy and her friend Anna sort-of host the week's second visit in Cockermouth, Cumbria. The hosts hope their host-less hosting won't put off the other holiday hosts.</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---tithe-barn-hotel/F6531845-93D2-43D9-8CFE443F5A0B9C53.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227123500 +0000" stop="20261227130000 +0000">
+		<title>Four in a Bed</title>
+		<desc>A bargain brekkie and seafront stroll prove popular at Dave and Meru's traditional seaside guest house, The Sanderling in Morecambe. But will their cleanliness scores tarnish their chances?</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---the-sanderling/2C895155-8BB4-495B-AB20C54FB5DCF733.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227130000 +0000" stop="20261227133000 +0000">
+		<title>Four in a Bed</title>
+		<desc>Will an unwelcome discovery in one of Lee and Janette's rooms in Skipton scupper their chances? Or can a top-tier breakfast turn things back around?</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---the-curious-fox/442BDD0A-BC2B-4549-B03EED6E75D69B90.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227133000 +0000" stop="20261227140000 +0000">
+		<title>Four in a Bed</title>
+		<desc>It's payment day. Toilet troubles, bathroom bothers and some very picky comments are all on the agenda before the payments are revealed and we find out who's won.</desc>
+		<icon src="https://ic.c4assets.com/vps/four-in-a-bed-series-17---payment-day/EA16FF1D-6C2D-488C-922143ED96AE8F84.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227140000 +0000" stop="20261227160000 +0000">
+		<title>Home Alone 3</title>
+		<desc>(1997) Comedy sequel starring Alex D. Linz as a resourceful boy who's stranded at home with chickenpox when a top-secret military microchip comes his way. Can he keep it safe from crooks?</desc>
+		<icon src="https://ic.c4assets.com/vps/home-alone-3/3EB04FCE-0696-46BF-A78299074CAA8A62.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227160000 +0000" stop="20261227170000 +0000">
+		<title>A Place in the Sun</title>
+		<desc>Lorna and Gordon are relocating to the beautiful town of Benalmádena on Spain's Costa del Sol. With a budget of £250k, can Ben Hillman find their perfect place with plenty of space?</desc>
+		<icon src="https://ic.c4assets.com/brands/a-place-in-the-sun/series-15/episode-18/036add9a-d0dd-4d8f-9700-903cfa0908ce.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227170000 +0000" stop="20261227180000 +0000">
+		<title>A Place in the Sun</title>
+		<desc>Jean Johansson helps Manigeh and Ian find their dream home. They love the Spanish lifestyle and the buzz of a busy town, but can Torrevieja deliver their every desire for their £90k budget?</desc>
+		<icon src="https://ic.c4assets.com/brands/a-place-in-the-sun/series-16/episode-37/ba67eff7-252d-4354-878b-1a068b421bda.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227180000 +0000" stop="20261227190000 +0000">
+		<title>A Place in the Sun</title>
+		<desc>Danni Menzies helps Poppy and her dad Philip realise their dream of finding a holiday home in Andalucía for their budget of £50k, that all the family can use to enjoy the Spanish sunshine.</desc>
+		<icon src="https://ic.c4assets.com/brands/a-place-in-the-sun/series-16/episode-38/8e7876ce-f0f1-4076-b5a8-73c31a87aa66.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227190000 +0000" stop="20261227210000 +0000">
+		<title>The Greatest Showman</title>
+		<desc>(2017) Hugh Jackman, Zac Efron and Michelle Williams star in the Golden-Globe-winning, toe-tapping smash hit musical about the life and times of P.T. Barnum, who created the circus.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227210000 +0000" stop="20261227230000 +0000">
+		<title>Big Fat Quiz of the Year 2026</title>
+		<desc>Jimmy Carr tests Richard Ayoade, Katherine Ryan, Roisin Conaty, Phil Wang, Sophie Willan and Sam Campbell on all things 2026, from Erling Haaland and Brooklyn Beckham to a viral orangutan.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261227230000 +0000" stop="20261228003000 +0000">
+		<title>Gogglebox Festive Special</title>
+		<desc>The Goggleboxers tuck in to the best Christmas TV, from Gladiators Celebrity Special to Corrie, Michael McIntyre's Christmas Wheel, First Dates at Christmas and much more. (S26 Ep16)</desc>
+		<icon src="https://ic.c4assets.com/vps/gogglebox-series-26/055A084C-6D4C-40EE-8CAF8ADFC49CBF2B.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261228003000 +0000" stop="20261228024000 +0000">
+		<title>Brassed Off</title>
+		<desc>(1996) Comedy-drama with Pete Postlethwaite, Ewan McGregor and Tara Fitzgerald. When a Yorkshire mining pit closes down, its band tries to win a music contest to restore community pride.</desc>
+		<icon src="https://ic.c4assets.com/vps/brassed-off/9234eb72-5250-40a2-82c5-768a45b689b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4S" start="20261228024000 +0000" stop="20261228042500 +0000">
+		<title>Flow</title>
+		<desc>(2024) Oscar-winning dialogue-free dystopian animated adventure. In a world transformed by drastically rising water levels, a solitary cat sets out to find safety.</desc>
+		<icon src="https://ic.c4assets.com/vps/flow-2024/BE62B739-06DE-42F3-A6BB0B6599CD3E11.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="4M" start="20261221070500 +0000" stop="20261221080000 +0000">
 		<title>Celebrity Undercover Boss USA</title>
@@ -5053,5 +4898,110 @@
 		<title>Rick and Morty [adult swim]</title>
 		<desc>Nomortland: Jerry hits the road as the acclaimed animated comedy continues. (S8 Ep8/10)</desc>
 		<icon src="https://ic.c4assets.com/vps/rick-and-morty-yr-8---nomortland/B1DFFE75-EB18-4DEC-BF83F8E0EB9C25DD.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227025000 +0000" stop="20261227070500 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/E4_Extra_logo_2022.svg/220px-E4_Extra_logo_2022.svg.png" />
+	</programme>
+	<programme channel="4M" start="20261227070500 +0000" stop="20261227080000 +0000">
+		<title>Don't Tell the Bride</title>
+		<desc>The Vegas One: It's time for one of DTTB's most iconic episodes ever. Simon's plotting a Las Vegas wedding for fiancé Kayleigh, but he may rip the whole family apart in the process.</desc>
+		<icon src="https://ic.c4assets.com/brands/dont-tell-the-bride/series-4/episode-6/8cb37768-aada-4656-8c54-f8bb7eade511.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227080000 +0000" stop="20261227090000 +0000">
+		<title>Don't Tell the Bride: Christmas...</title>
+		<desc>...Revenge: In this yuletide revisit the brides look back on their special day and get even with the grooms for the 'dream weddings' they organised by giving them nightmare Christmas gifts.</desc>
+		<icon src="https://ic.c4assets.com/brands/dont-tell-the-bride/series-5/episode-15/10d62037-ef50-432d-8faa-13f58705f08d.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227090000 +0000" stop="20261227100000 +0000">
+		<title>Don't Tell the Bride: Christmas...</title>
+		<desc>...Revenge: In this festive revisit some of the brides recall their nuptials and get their own back on the grooms for dropping wedding clangers with a yuletide set of embarrassing forfeits.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227100000 +0000" stop="20261227110000 +0000">
+		<title>Don't Tell the Bride: Christmas...</title>
+		<desc>...on Ice: Rosie yearns for a classy, fairy tale wedding, but groom Nick wants to throw a Christmas-themed event, despite his bride-to-be's unhappy associations with the festive season.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227110000 +0000" stop="20261227120000 +0000">
+		<title>Couples Come Dine with Me</title>
+		<desc>In and around Marbella, extrovert Jojo and Adrian's 1970s-inspired menu competes with fun-loving Mark and Zoe's international nosh and spiritual Caz and Dave's Jewish family feast.</desc>
+		<icon src="https://ic.c4assets.com/vps/couples-come-dine-with-me/409f39a4-d527-4a2a-bb5f-cd38d1b2d2b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227120000 +0000" stop="20261227130000 +0000">
+		<title>Couples Come Dine with Me</title>
+		<desc>In Birmingham, Veda and Varun kick off with a Bollywood bash, Rachel and Anna serve up home-cooked favourites, and Dave and Su plan a Mad Hatter's tea party with costumes to boot.</desc>
+		<icon src="https://ic.c4assets.com/vps/couples-come-dine-with-me/409f39a4-d527-4a2a-bb5f-cd38d1b2d2b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227130000 +0000" stop="20261227140000 +0000">
+		<title>Couples Come Dine with Me</title>
+		<desc>In Birmingham, competitive Corinne and Dal hope that their attention to detail will give them the edge. Jack and Georgie serve home-cooked favourites. And James and Adele do fine dining.</desc>
+		<icon src="https://ic.c4assets.com/vps/couples-come-dine-with-me/409f39a4-d527-4a2a-bb5f-cd38d1b2d2b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227140000 +0000" stop="20261227150000 +0000">
+		<title>Couples Come Dine with Me</title>
+		<desc>In Kent, Katie and 6' 7'' Dan serve portions suited to Dan's giant appetite. Simon and Jacqui flummox their guests with a French menu. And can Paul and Claire dance their way to the grand?</desc>
+		<icon src="https://ic.c4assets.com/vps/couples-come-dine-with-me/409f39a4-d527-4a2a-bb5f-cd38d1b2d2b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227150000 +0000" stop="20261227160000 +0000">
+		<title>Undercover Boss USA</title>
+		<desc>Mitchell Modell, CEO of Modell's Sporting Goods, America's oldest family-owned company selling athletics apparel and equipment, goes incognito in his own firm. (S4 Ep10/14)</desc>
+		<icon src="https://ic.c4assets.com/brands/undercover-boss-usa/series-4/episode-1/c8a62320-09f1-453f-922c-1984fd76cf22.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227160000 +0000" stop="20261227170000 +0000">
+		<title>Ramsay's 24 Hours to Hell and Back</title>
+		<desc>Los Toros: Gordon visits Los Toros, a family-run Mexican restaurant in Chatsworth, California, to restyle the premises with a warm, modern colour scheme and introduce a new menu. (S2 Ep8)</desc>
+		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-2/episode-8/78b57ab9-1175-481a-8a3b-b61673a1c98b.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227170000 +0000" stop="20261227180000 +0000">
+		<title>Ramsay's 24 Hours to Hell and Back</title>
+		<desc>M'Dears Bakery and Bistro: In LA, Gordon visits M'Dears Bakery and Bistro, which specialises in Southern cuisine with a Californian twist, to revamp the dining area and the menu. (S2 Ep9)</desc>
+		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-2/episode-9/04c78c9e-8532-49e3-a304-c2685fa9724f.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227180000 +0000" stop="20261227190000 +0000">
+		<title>Ramsay's 24 Hours to Hell and Back</title>
+		<desc>Social: Gordon Ramsay revamps the menu and redecorates at Social, a restaurant in affluent Costa Mesa in California. What will the customers think of the improvements? (S2 Ep10)</desc>
+		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-2/episode-10/3874fb76-7c1a-4354-ad7b-ec2294c192f2.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227190000 +0000" stop="20261227200000 +0000">
+		<title>Ramsay's 24 Hours to Hell and Back</title>
+		<desc>Lowery's Seafood Restaurant: Gordon revamps Lowery's Seafood in Tappahannock, Virginia, where he finds two brothers - the owner and the manager - at loggerheads. (S3 Ep1)</desc>
+		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-3/episode-1/718d56a9-097d-4fc5-87be-ae4806275a62.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227200000 +0000" stop="20261227210000 +0000">
+		<title>Ramsay's 24 Hours to Hell and Back</title>
+		<desc>Blend on Main: Gordon Ramsay and his team visit struggling Blend on Main in New Jersey and give it a spectacular renovation, a new menu and hope for the future. (S3 Ep2)</desc>
+		<icon src="https://ic.c4assets.com/brands/ramsays-24-hours-to-hell-and-back/series-3/episode-2/06a71297-256e-403b-97b8-2a1180235692.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227210000 +0000" stop="20261227230000 +0000">
+		<title>The Inbetweeners Movie</title>
+		<desc>(2011) Outrageous comedy with Simon Bird, Joe Thomas, Blake Harrison and James Buckley. School is over, so the boys celebrate with a scandalous lads' holiday in Crete.</desc>
+		<icon src="https://ic.c4assets.com/vps/inbetweeners-feature-film/13D1A5D3-7354-424C-933716C985AC9336.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227230000 +0000" stop="20261227235000 +0000">
+		<title>8 Out of 10 Cats</title>
+		<desc>Jimmy Carr hosts with captains Rob Beckett and Aisling Bea, together with Gabby Logan, Ellie Simmonds, Alex Brooker and David O'Doherty for a sporty edition of the panel show. (S19 Ep9)</desc>
+		<icon src="https://ic.c4assets.com/brands/8-out-of-10-cats/series-20/episode-9/dd664ee9-06ff-4d85-a3ee-67d0be162d0c.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261227235000 +0000" stop="20261228004000 +0000">
+		<title>8 Out of 10 Cats</title>
+		<desc>Jimmy Carr hosts with captains Rob Beckett and Aisling Bea. Guests Jermaine Jenas, Denise Van Outen, Michelle Wolf and Sam Simmons discuss the most talked about Brits of 2016. (S19 Ep10)</desc>
+		<icon src="https://ic.c4assets.com/brands/8-out-of-10-cats/series-20/episode-10/0e9123a5-2e37-4548-86a2-31395a49e055.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261228004000 +0000" stop="20261228014000 +0000">
+		<title>8 Out of 10 Cats Does Countdown</title>
+		<desc>Jimmy Carr hosts, with captains Sean Lock and Jon Richardson joined by guests Kathy Burke and Josh Widdicombe. Dara O Briain and Joe Wilkinson assist Susie Dent and Rachel Riley. (S3 Ep3)</desc>
+		<icon src="https://ic.c4assets.com/brands/8-out-of-10-cats-does-countdown/series-4/episode-3/1b0659f2-f443-4ae9-b765-7c44b227f217.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261228014000 +0000" stop="20261228022000 +0000">
+		<title>8 Out of 10 Cats</title>
+		<desc>Jimmy Carr hosts with captains Rob Beckett and Aisling Bea, together with Gabby Logan, Ellie Simmonds, Alex Brooker and David O'Doherty for a sporty edition of the panel show. (S19 Ep9)</desc>
+		<icon src="https://ic.c4assets.com/brands/8-out-of-10-cats/series-20/episode-9/dd664ee9-06ff-4d85-a3ee-67d0be162d0c.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="4M" start="20261228022000 +0000" stop="20261228030000 +0000">
+		<title>8 Out of 10 Cats</title>
+		<desc>Jimmy Carr hosts with captains Rob Beckett and Aisling Bea. Guests Jermaine Jenas, Denise Van Outen, Michelle Wolf and Sam Simmons discuss the most talked about Brits of 2016. (S19 Ep10)</desc>
+		<icon src="https://ic.c4assets.com/brands/8-out-of-10-cats/series-20/episode-10/0e9123a5-2e37-4548-86a2-31395a49e055.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 </tv>
