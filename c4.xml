@@ -3024,10 +3024,15 @@
 		<desc>(1994) Festive family drama starring Richard Attenborough as a department store Santa who insists that he's the real Santa Claus. But can he prove it in court?</desc>
 		<icon src="https://ic.c4assets.com/vps/miracle-on-34th-street/7162ce94-6dea-408f-8711-c02fc0fd89fd.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="F4" start="20261227131500 +0000" stop="20261227152500 +0000">
+	<programme channel="F4" start="20261227131500 +0000" stop="20261227152000 +0000">
 		<title>Turner &amp; Hooch</title>
 		<desc>(1989) Comedy-thriller starring Tom Hanks. A cop investigates a murder to which there's just one witness: Hooch, a slobbering, beer-drinking French mastiff, who now needs 24/7 protection.</desc>
 		<icon src="https://ic.c4assets.com/vps/turner-and-hooch/227202fc-aa42-48fc-97ae-a23eebade6de.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261227152000 +0000" stop="20261227152500 +0000">
+		<title>Wild Horse Nine Interview Special</title>
+		<desc>Writer/director Martin McDonagh and cast discuss the Film4-produced political comedy thriller Wild Horse Nine.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="F4" start="20261227152500 +0000" stop="20261227181500 +0000">
 		<title>Tora! Tora! Tora!</title>
@@ -3041,7 +3046,7 @@
 	</programme>
 	<programme channel="F4" start="20261227210000 +0000" stop="20261227234000 +0000">
 		<title>Erin Brockovich</title>
-		<desc>(2000) Fact-based legal drama. Julia Roberts won an Oscar, Golden Globe and BAFTA for her portrayal of a single mum making a huge impact at a legal firm despite having no formal training.</desc>
+		<desc>(2000) Legal drama based on a true story. Julia Roberts stars as an earthy single mum who takes on a huge corporate lawsuit despite having no training as a lawyer. With Albert Finney.</desc>
 		<icon src="https://ic.c4assets.com/vps/erin-brockovich-2000/21290998-6A9C-4797-8D1B47BAF2A95459.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="F4" start="20261227234000 +0000" stop="20261228014000 +0000">
@@ -3411,7 +3416,7 @@
 	</programme>
 	<programme channel="4S" start="20261228003000 +0000" stop="20261228024000 +0000">
 		<title>Brassed Off</title>
-		<desc>(1996) Comedy-drama with Pete Postlethwaite, Ewan McGregor and Tara Fitzgerald. When a Yorkshire mining pit closes down, its band tries to win a music contest to restore community pride.</desc>
+		<desc>(1996) Comedy-drama with Pete Postlethwaite, Ewan McGregor and Tara Fitzgerald. When a Yorkshire mining pit closes down, its band enters a music contest to restore community pride.</desc>
 		<icon src="https://ic.c4assets.com/vps/brassed-off/9234eb72-5250-40a2-82c5-768a45b689b6.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="4S" start="20261228024000 +0000" stop="20261228042500 +0000">
