@@ -86,7 +86,7 @@
 	</programme>
 	<programme channel="C4" start="20261230173000 +0000" stop="20261230200000 +0000">
 		<title>The Martian</title>
-		<desc>(2015) Matt Damon stars in Ridley Scott's drama about an astronaut who accidentally gets left behind on Mars. Oops. How will he survive and how on earth can he get home?</desc>
+		<desc>(2015) Matt Damon stars in Ridley Scott's Golden-Globe-winning drama as an astronaut who accidentally gets stranded on Mars. How will he survive and how on earth can he get back to Earth?</desc>
 		<icon src="https://ic.c4assets.com/vps/martian-the/8C3C4D76-127A-423A-83DCEBCF7D61AEB2.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="C4" start="20261230200000 +0000" stop="20261230220500 +0000">
@@ -1036,7 +1036,7 @@
 	</programme>
 	<programme channel="E4" start="20261230220000 +0000" stop="20261230230500 +0000">
 		<title>Gogglebox</title>
-		<desc>What do the Goggleboxers think of this week's top TV? (S28 Ep15)</desc>
+		<desc>On the 'Box this time: Mary Berry's Christmas Countdown, 24 Hours in Police Custody, Trinity, The Muppet Christmas Carol, Mariah Carey: Merry Christmas to All! and much more. (S28 Ep15)</desc>
 		<icon src="https://ic.c4assets.com/vps/gogglebox-series-28/1BB1D771-E932-432F-82DCEC6069B4EC27.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="E4" start="20261230230500 +0000" stop="20261231000500 +0000">
@@ -3189,9 +3189,14 @@
 		<desc>(2005) Fantasy adventure from the world of Jumanji. A mysterious board game plunges two brothers deep into space, where dangerous aliens lurk.</desc>
 		<icon src="https://ic.c4assets.com/vps/zathura-a-space-adventure/979EB371-9F5F-4A88-8E49422AA1852107.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="F4" start="20261230145500 +0000" stop="20261230164000 +0000">
+	<programme channel="F4" start="20261230145500 +0000" stop="20261230163500 +0000">
 		<title>The Son of Robin Hood</title>
-		<desc>(1958) Swashbuckling adventure starring June Laverick. Robin Hood is dead and his band of followers seek a worthy new leader. And they get one who exceeds all their expectations.</desc>
+		<desc>(1958) Swashbuckling adventure starring June Laverick. Robin Hood is dead and his band of followers seek a worthy new leader. They get one who exceeds all their expectations...</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261230163500 +0000" stop="20261230164000 +0000">
+		<title>Wild Horse Nine Interview Special</title>
+		<desc>Writer/director Martin McDonagh and cast discuss the Film4-produced political comedy thriller Wild Horse Nine.</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="F4" start="20261230164000 +0000" stop="20261230184500 +0000">
@@ -3490,7 +3495,7 @@
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="4S" start="20261230090000 +0000" stop="20261230095500 +0000">
-		<title>Countdown</title>
+		<title>Countdown: Champion of Champions</title>
 		<desc>Colin Murray, Rachel Riley and Susie Dent host, with Mark Chapman in Dictionary Corner, as contestants race against the clock to pit their wits against vowels, consonants and numbers.</desc>
 		<icon src="https://ic.c4assets.com/vps/countdown/9F551DCB-BA8E-43DC-9C9F94BF045664C3.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
@@ -4171,8 +4176,8 @@
 	</programme>
 	<programme channel="4M" start="20261230110000 +0000" stop="20261230120000 +0000">
 		<title>Don't Tell the Bride</title>
-		<desc>The One in a Barn: Nathan is plotting a rural knees-up in a big old barn for his fiancée Nicky. But will his plans be derailed by his mother-in-law, who wants to plan the wedding herself?</desc>
-		<icon src="https://ic.c4assets.com/brands/dont-tell-the-bride/series-4/episode-11/6f2f6ea1-0dcd-4ef7-9ebb-696cc7df80f7.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+		<desc>The One with the Paintballing Hen Do: Cameron wants to give fiancée Sarah her dream wedding. But sending Sarah on a paintballing hen do isn't the best start...</desc>
+		<icon src="https://ic.c4assets.com/brands/dont-tell-the-bride/series-5/episode-3/5644a757-dcef-40f2-bef1-da037b87cd2d.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="4M" start="20261230120000 +0000" stop="20261230130000 +0000">
 		<title>Don't Tell the Bride</title>
