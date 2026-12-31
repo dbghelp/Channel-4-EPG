@@ -3279,10 +3279,15 @@
 		<desc>Jeanette and Ian have dreamed for years about owning a holiday home by Spain's popular Mar Menor. Scarlette Douglas impresses them with fantastic properties for their budget of £75,000.</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="F4" start="20261231110000 +0000" stop="20261231130000 +0000">
+	<programme channel="F4" start="20261231110000 +0000" stop="20261231125000 +0000">
 		<title>River of No Return</title>
 		<desc>(1954) Western with Robert Mitchum and Marilyn Monroe. An ex-con and a saloon singer steer a raft through hostile territory to face a showdown with her crooked fiancé. With Rory Calhoun.</desc>
 		<icon src="https://ic.c4assets.com/vps/river-of-no-return-1954/4B43FC27-387E-43D8-87CCDD3A6C4900B5.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261231125000 +0000" stop="20261231130000 +0000">
+		<title>Wild Horse Nine Interview Special</title>
+		<desc>Writer/director Martin McDonagh and cast discuss the Film4-produced political comedy thriller Wild Horse Nine.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="F4" start="20261231130000 +0000" stop="20261231145000 +0000">
 		<title>Men in Black</title>
@@ -3294,10 +3299,15 @@
 		<desc>(2002) Tommy Lee Jones and Will Smith star in the action sequel to their sci-fi comedy about US government agents who secretly protect Earth from extraterrestrial criminals.</desc>
 		<icon src="https://ic.c4assets.com/vps/men-in-black-ii/51233982-407c-4cd6-8fa5-48692deaadac.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="F4" start="20261231163500 +0000" stop="20261231184500 +0000">
+	<programme channel="F4" start="20261231163500 +0000" stop="20261231184000 +0000">
 		<title>Men in Black 3</title>
-		<desc>(2012) Sci-fi comedy sequel with Will Smith, Tommy Lee Jones and Josh Brolin. Agent J travels to the 1960s to save his friend from being killed by a monstrous alien.</desc>
+		<desc>(2012) Sci-fi comedy sequel with Will Smith, Tommy Lee Jones and Josh Brolin. Agent J time-travels back to the 1960s to save K from being killed by a monstrous alien.</desc>
 		<icon src="https://ic.c4assets.com/vps/men-in-black-3/c1b71f9c-88c8-4c8b-a7b0-49ef9fc72f21.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20261231184000 +0000" stop="20261231184500 +0000">
+		<title>Independence Day: Resurgence...</title>
+		<desc>...Interview Special: Director Roland Emmerich and stars Jeff Goldblum, Liam Hemsworth and Charlotte Gainsbourg talk about making the sci-fi sequel Independence Day: Resurgence.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="F4" start="20261231184500 +0000" stop="20261231210000 +0000">
 		<title>Independence Day: Resurgence</title>
@@ -3306,7 +3316,7 @@
 	</programme>
 	<programme channel="F4" start="20261231210000 +0000" stop="20261231231000 +0000">
 		<title>Predator</title>
-		<desc>(1987) Sci-fi thriller starring Arnold Schwarzenegger. A US commando unit gets trapped in the jungle by a murderous, seemingly invincible alien hunter. But they ain't got time to bleed.</desc>
+		<desc>(1987) Schwarzenegger sci-fi jungle action. An alien hunter on an intergalactic big game safari chooses a unit of huge US marines as his quarry. But they ain't got time to bleed.</desc>
 		<icon src="https://ic.c4assets.com/vps/predator/fdc481d8-8cab-4db5-a3a1-0d3324176a62.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="F4" start="20261231231000 +0000" stop="20270101013000 +0000">
@@ -3590,7 +3600,7 @@
 		<icon src="https://ic.c4assets.com/vps/the-vourdalak/D6B8EBA9-9FE5-4AE9-933224EA13D70C04.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="4S" start="20261231090000 +0000" stop="20261231095000 +0000">
-		<title>Countdown</title>
+		<title>Countdown: Champion of Champions</title>
 		<desc>Colin Murray, Rachel Riley and Susie Dent host, with Mark Chapman in Dictionary Corner, as contestants race against the clock to pit their wits against vowels, consonants and numbers.</desc>
 		<icon src="https://ic.c4assets.com/vps/countdown/9F551DCB-BA8E-43DC-9C9F94BF045664C3.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
@@ -3646,7 +3656,7 @@
 	</programme>
 	<programme channel="4S" start="20261231182000 +0000" stop="20261231210000 +0000">
 		<title>The Martian</title>
-		<desc>(2015) Matt Damon stars in Ridley Scott's drama about an astronaut who accidentally gets left behind on Mars. Oops. How will he survive and how on earth can he get home?</desc>
+		<desc>(2015) Matt Damon stars in Ridley Scott's Golden-Globe-winning drama as an astronaut who accidentally gets stranded on Mars. How will he survive and how on earth can he get back to Earth?</desc>
 		<icon src="https://ic.c4assets.com/vps/martian-the/8C3C4D76-127A-423A-83DCEBCF7D61AEB2.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="4S" start="20261231210000 +0000" stop="20261231230000 +0000">
