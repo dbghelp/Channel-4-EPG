@@ -1086,12 +1086,12 @@
 	</programme>
 	<programme channel="E4" start="20270101103000 +0000" stop="20270101110000 +0000">
 		<title>Friends</title>
-		<desc>The One with the Sonogram at the End: Ross's ex-wife is pregnant and Rachel learns that the man she left at the altar went on their honeymoon with her maid of honour. (S1 Ep2)</desc>
+		<desc>The One with the Sonogram at the End: Ross's ex-wife is pregnant. Rachel learns that the man she left at the altar went on their honeymoon with her maid of honour. (S1 Ep2)</desc>
 		<icon src="https://ic.c4assets.com/vps/friends---yr-1/6457EA1D-577C-45DF-B83739B6E585B9FB.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="E4" start="20270101110000 +0000" stop="20270101113000 +0000">
 		<title>Friends</title>
-		<desc>The One with George Stephanopolous: While the guys go to a hockey game but end up at the hospital, the women spy on President Clinton's top aide. (S1 Ep4)</desc>
+		<desc>The One with George Stephanopolous: The guys go to a hockey game but end up at the hospital. Meanwhile, the women spy on President Clinton's top aide. (S1 Ep4)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="E4" start="20270101113000 +0000" stop="20270101120000 +0000">
@@ -1116,7 +1116,7 @@
 	</programme>
 	<programme channel="E4" start="20270101133000 +0000" stop="20270101140000 +0000">
 		<title>Friends</title>
-		<desc>The One Where Underdog Gets Away: Monica's Thanksgiving dinner goes disastrously wrong. Meanwhile, Joey becomes the poster boy for an STI campaign. (S1 Ep9)</desc>
+		<desc>The One Where Underdog Gets Away: Monica's Thanksgiving dinner goes disastrously wrong. Joey becomes the poster boy for an STI campaign. (S1 Ep9)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="E4" start="20270101140000 +0000" stop="20270101143000 +0000">
@@ -1156,7 +1156,7 @@
 	</programme>
 	<programme channel="E4" start="20270101173000 +0000" stop="20270101180000 +0000">
 		<title>Friends</title>
-		<desc>The One with All the Poker: When the women lose money to the guys in a poker match they seek out Monica's Aunt Iris for card-playing lessons, and demand a rematch. (S1 Ep18)</desc>
+		<desc>The One with All the Poker: When the women lose money to the guys in a poker match, they seek out Monica's Aunt Iris for card-playing lessons, and demand a rematch. (S1 Ep18)</desc>
 		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="E4" start="20270101180000 +0000" stop="20270101183000 +0000">
@@ -3374,10 +3374,15 @@
 		<desc>(1960) Second World War drama. Kenneth More stars as the British captain charged with finding and destroying the Bismarck, Germany's largest battleship. Directed by Lewis Gilbert.</desc>
 		<icon src="https://ic.c4assets.com/vps/sink-the-bismarck/b0bb56f4-cbc7-4748-ad83-416646ecfe92.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
-	<programme channel="F4" start="20270101130000 +0000" stop="20270101164500 +0000">
+	<programme channel="F4" start="20270101130000 +0000" stop="20270101163500 +0000">
 		<title>The Longest Day</title>
 		<desc>(1962) War drama. Darryl F Zanuck's classic Oscar-winning recreation of the Allied landings in Normandy on 6 June 1944, with an all-star British, American, German and French cast.</desc>
 		<icon src="https://ic.c4assets.com/vps/the-longest-day/F5885F23-483E-46BC-98ECCBDE2A2945DA.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
+	</programme>
+	<programme channel="F4" start="20270101163500 +0000" stop="20270101164500 +0000">
+		<title>Wild Horse Nine Interview Special</title>
+		<desc>Writer/director Martin McDonagh and cast discuss the Film4-produced political comedy thriller Wild Horse Nine.</desc>
+		<icon src="https://ic.c4assets.com/defaultImage_all4.png?interpolation=progressive-bicubic&amp;output-format=png&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="F4" start="20270101164500 +0000" stop="20270101185000 +0000">
 		<title>Turner &amp; Hooch</title>
@@ -3401,7 +3406,7 @@
 	</programme>
 	<programme channel="F4" start="20270102015500 +0000" stop="20270102034500 +0000">
 		<title>Commando</title>
-		<desc>(1985) Thriller starring Arnold Schwarzenegger. To free his kidnapped daughter, an ex US commando must agree to assassinate a South American president. But he's not as pliant as he seems...</desc>
+		<desc>(1985) One-man-army Schwarzenegger action. Mercenaries kidnap an ex-marine's daughter to strongarm him into assassinating a South American dictator. Which of them will he kill last?</desc>
 		<icon src="https://ic.c4assets.com/vps/commando-1985/ac3a4715-3cd5-481a-a768-afa0a6b122b0.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="F4" start="20270102034500 +0000" stop="20270102110000 +0000">
@@ -3751,7 +3756,7 @@
 	</programme>
 	<programme channel="4S" start="20270102031500 +0000" stop="20270102043500 +0000">
 		<title>Gogglebox Festive Special</title>
-		<desc>A bumper, super-stuffed edition as Britain's sharpest armchair critics review 2026's Christmas TV. (S28 Ep17)</desc>
+		<desc>The Goggleboxers check out 2026's Christmas telly, from Bake Off to The Masked Singer, The 1% Club, Adrian Mole, Onwards and Sideways, Fall 2, Only Connect and Dynamo vs Houdini. (S28 Ep17)</desc>
 		<icon src="https://ic.c4assets.com/vps/gogglebox-series-28---xmas/74EF8857-E6A8-4C83-97277D726D35FDC4.jpg?interpolation=progressive-bicubic&amp;output-format=jpeg&amp;output-quality=90{&amp;resize}" />
 	</programme>
 	<programme channel="4S" start="20270102043500 +0000" stop="20270102090000 +0000">
